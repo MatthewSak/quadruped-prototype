@@ -1,10 +1,22 @@
 # 12-joint quadruped prototype
 
-A personal mechanical and embedded-systems project built around 12 DM996 servos, a split printed chassis, and a one-leg fit test. Revision G uses an open service frame, lightened leg links, and separate mounts for electronics and wiring.
+A personal mechanical and embedded-systems project built around 12 DM996 servos, a split printed chassis, and a first-leg print and a servo horn fit check. Revision G uses an open service frame, lightened leg links, and separate mounts for electronics and wiring.
 
 ![Generated CAD of the open-frame Revision G quadruped](docs/quadruped-cad.jpg)
 
-[Engineering report](docs/engineering-report.pdf) · [LaTeX source](docs/engineering-report.tex) · [Editable geometry](cad/source/) · [Printable parts](cad/print-parts/)
+[Engineering report](docs/engineering-report.pdf) · [LaTeX source](docs/engineering-report.tex) · [Editable geometry](cad/source/) · [Printable parts](cad/print-parts/) · [Reproduce the CAD](#reproduce-the-cad)
+
+## Reproduce the CAD
+
+Use a Python 3 virtual environment, then run these commands from the repository root.
+
+```sh
+python3 -m pip install -r cad/source/requirements.txt
+python3 cad/source/build_speed_robot.py
+python3 cad/verify_exports.py
+```
+
+The exporter writes to `cad/Regenerated/`. The [verification script](cad/verify_exports.py) compares the filenames, coordinate bounds and enclosed volumes of its 37 default print meshes with the released STLs. See the [archived verification result](results/Portable_source_check.json). For a first hardware fit check, start with the five `Front_right_*` pieces in [the print files](cad/print-parts/).
 
 ## What I verified
 
@@ -48,13 +60,6 @@ The diagram is a planned architecture. It omits wire sizing, fusing, connector s
 | [cad/reference](cad/reference/) | Assembly meshes for visual inspection, including modeled component envelopes |
 | [results](results/) | Geometry and collision screens, estimated mass, and actuator sizing assumptions |
 
-From a Python environment with the packages listed in [requirements.txt](cad/source/requirements.txt), run the export script from the repository root.
-
-```sh
-python3 -m pip install -r cad/source/requirements.txt
-python3 cad/source/build_speed_robot.py
-```
-
 SpotMicroAI V1.00 supplied initial overall envelope measurements. The published chassis, leg geometry and component envelopes are generated from parameters.
 
-The exporter writes its generated files to `cad/Regenerated/`. Reference assemblies are intended for fit inspection. Check the real hardware interfaces and joint clearance before printing all four legs.
+Use the reference assemblies for visual fit inspection. Check the real hardware interfaces and joint clearance before printing all four legs.

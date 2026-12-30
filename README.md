@@ -39,8 +39,6 @@ The exporter writes to `cad/Regenerated/`. The [verification script](cad/verify_
 
 <img src="docs/diagrams/quadruped-control-and-power.png" width="620" alt="The planned Raspberry Pi and ESP32 link leads to PCA9685 commands for twelve joints. A planned 3S supply feeds the servos through two banks.">
 
-[Editable diagram source](docs/diagrams/quadruped-control-and-power.mmd)
-
 The diagram is a planned architecture. It omits wire sizing, fusing, connector selection and commissioning checks.
 
 ## Project files

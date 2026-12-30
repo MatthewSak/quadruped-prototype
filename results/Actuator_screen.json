@@ -1,0 +1,297 @@
+{
+  "revision": "RevG candidate gait screen",
+  "mass_inputs_g": {
+    "upper_print": 20.909997443941517,
+    "lower_print": 25.136519760973783,
+    "knee_servo_and_horn": 57.5,
+    "foot": 5.057602882448478
+  },
+  "actuator_assumptions": {
+    "stall_kgfcm_at_6V": 15.0,
+    "no_load_deg_s": 461.53846153846155,
+    "torque_speed_model": "Assumed linear relation, not measured on the actual units."
+  },
+  "hardware_mass_budget_g": {
+    "minimum": 1375,
+    "central": 1558,
+    "maximum": 1765
+  },
+  "rows": [
+    {
+      "mass_kg": 2.0805541698242793,
+      "speed_m_s": 0.1,
+      "stride_world_mm": 80,
+      "cycle_s": 0.8,
+      "swing_s": 0.4,
+      "body_lowering_mm": 0,
+      "contact_torque_peak_kgfcm": {
+        "pitch": 6.131519027484081,
+        "knee": 6.933603776170825,
+        "roll": 5.5894863107018775
+      },
+      "stance_speed_peak_deg_s": {
+        "pitch": 26.24806603632169,
+        "knee": 24.745673241275654,
+        "roll": 3.959873902203981e-05
+      },
+      "swing_speed_peak_deg_s": {
+        "pitch": 80.09839497278153,
+        "knee": 103.74158144192916,
+        "roll": 1.3764339439394462
+      },
+      "swing_lumped_gravity_inertia_peak_kgfcm": {
+        "pitch": 0.6375068343737768,
+        "knee": 0.06394036068322045,
+        "roll": 0.496311086681758
+      },
+      "contact_only_stance_curve_utilization": 0.46432439090934857,
+      "contact_plus_absolute_leg_allowance_utilization": 0.4677952614097774,
+      "swing_lumped_mass_curve_utilization": 0.22903421969773236,
+      "swing_double_lumped_mass_curve_utilization": 0.2399268272833615,
+      "sampled_geometric_angle_min_deg": [
+        112.78559710265843,
+        66.27257222310999,
+        6.000000000000055
+      ],
+      "sampled_geometric_angle_max_deg": [
+        124.41527384428566,
+        81.63130266613541,
+        6.14680868311093
+      ],
+      "max_ik_residual_mm": 9.760680731653213e-07
+    },
+    {
+      "mass_kg": 2.0805541698242793,
+      "speed_m_s": 0.15,
+      "stride_world_mm": 80,
+      "cycle_s": 0.5333333333333333,
+      "swing_s": 0.26666666666666666,
+      "body_lowering_mm": 0,
+      "contact_torque_peak_kgfcm": {
+        "pitch": 6.131519027484081,
+        "knee": 6.933603776170825,
+        "roll": 5.5894863107018775
+      },
+      "stance_speed_peak_deg_s": {
+        "pitch": 39.37209905445343,
+        "knee": 37.118509861888015,
+        "roll": 5.9398109442554414e-05
+      },
+      "swing_speed_peak_deg_s": {
+        "pitch": 120.14759245916503,
+        "knee": 155.61237216299924,
+        "roll": 2.0646509159050765
+      },
+      "swing_lumped_gravity_inertia_peak_kgfcm": {
+        "pitch": 0.9879942800972723,
+        "knee": 0.11469939352352398,
+        "roll": 0.5528334747009596
+      },
+      "contact_only_stance_curve_utilization": 0.46536646049148866,
+      "contact_plus_absolute_leg_allowance_utilization": 0.4791496403799995,
+      "swing_lumped_mass_curve_utilization": 0.3446387963265961,
+      "swing_double_lumped_mass_curve_utilization": 0.35212855091257184,
+      "sampled_geometric_angle_min_deg": [
+        112.78559710265846,
+        66.27257222311,
+        6.000000000000055
+      ],
+      "sampled_geometric_angle_max_deg": [
+        124.41527384428568,
+        81.63130266613541,
+        6.146808683110932
+      ],
+      "max_ik_residual_mm": 9.760681356888893e-07
+    },
+    {
+      "mass_kg": 2.0805541698242793,
+      "speed_m_s": 0.2,
+      "stride_world_mm": 80,
+      "cycle_s": 0.4,
+      "swing_s": 0.2,
+      "body_lowering_mm": 0,
+      "contact_torque_peak_kgfcm": {
+        "pitch": 6.131519027484081,
+        "knee": 6.933603776170825,
+        "roll": 5.5894863107018775
+      },
+      "stance_speed_peak_deg_s": {
+        "pitch": 52.49613207264338,
+        "knee": 49.49134648255131,
+        "roll": 7.919747804407962e-05
+      },
+      "swing_speed_peak_deg_s": {
+        "pitch": 160.19678994556307,
+        "knee": 207.4831628838583,
+        "roll": 2.7528678878788924
+      },
+      "swing_lumped_gravity_inertia_peak_kgfcm": {
+        "pitch": 1.4790169709201209,
+        "knee": 0.1869007743910537,
+        "roll": 0.6319648179388057
+      },
+      "contact_only_stance_curve_utilization": 0.46640853007397554,
+      "contact_plus_absolute_leg_allowance_utilization": 0.49048046989300886,
+      "swing_lumped_mass_curve_utilization": 0.46154127263596423,
+      "swing_double_lumped_mass_curve_utilization": 0.4735504896178942,
+      "sampled_geometric_angle_min_deg": [
+        112.78559710265843,
+        66.27257222310999,
+        6.000000000000055
+      ],
+      "sampled_geometric_angle_max_deg": [
+        124.41527384428566,
+        81.63130266613541,
+        6.14680868311093
+      ],
+      "max_ik_residual_mm": 9.760680731653213e-07
+    },
+    {
+      "mass_kg": 2.0805541698242793,
+      "speed_m_s": 0.25,
+      "stride_world_mm": 80,
+      "cycle_s": 0.32,
+      "swing_s": 0.16,
+      "body_lowering_mm": 0,
+      "contact_torque_peak_kgfcm": {
+        "pitch": 6.131519027484081,
+        "knee": 6.933603776170828,
+        "roll": 5.5894863107018775
+      },
+      "stance_speed_peak_deg_s": {
+        "pitch": 65.62016509083332,
+        "knee": 61.86418310315639,
+        "roll": 9.899685028358363e-05
+      },
+      "swing_speed_peak_deg_s": {
+        "pitch": 200.2459874319611,
+        "knee": 259.35395360487746,
+        "roll": 3.4410848598417942
+      },
+      "swing_lumped_gravity_inertia_peak_kgfcm": {
+        "pitch": 2.110465733506934,
+        "knee": 0.2799616706342243,
+        "roll": 0.7337051163739216
+      },
+      "contact_only_stance_curve_utilization": 0.469645752656961,
+      "contact_plus_absolute_leg_allowance_utilization": 0.5015699468401953,
+      "swing_lumped_mass_curve_utilization": 0.5797350239158093,
+      "swing_double_lumped_mass_curve_utilization": 0.5975549782639971,
+      "sampled_geometric_angle_min_deg": [
+        112.78559710265841,
+        66.27257222311,
+        6.000000000000055
+      ],
+      "sampled_geometric_angle_max_deg": [
+        124.41527384428566,
+        81.6313026661354,
+        6.146808683110929
+      ],
+      "max_ik_residual_mm": 9.76068057261544e-07
+    },
+    {
+      "mass_kg": 2.0805541698242793,
+      "speed_m_s": 0.2,
+      "stride_world_mm": 80,
+      "cycle_s": 0.4,
+      "swing_s": 0.2,
+      "body_lowering_mm": 10,
+      "contact_torque_peak_kgfcm": {
+        "pitch": 6.12920815983675,
+        "knee": 8.370298942840323,
+        "roll": 5.5894863107018775
+      },
+      "stance_speed_peak_deg_s": {
+        "pitch": 54.79689949587919,
+        "knee": 39.603352098725736,
+        "roll": 8.59665269672405e-05
+      },
+      "swing_speed_peak_deg_s": {
+        "pitch": 157.34142319567036,
+        "knee": 168.851429047485,
+        "roll": 2.991378263484876
+      },
+      "swing_lumped_gravity_inertia_peak_kgfcm": {
+        "pitch": 1.514527320166242,
+        "knee": 0.1987018871271503,
+        "roll": 0.6663256842296186
+      },
+      "contact_only_stance_curve_utilization": 0.5615013907909704,
+      "contact_plus_absolute_leg_allowance_utilization": 0.5658221426920721,
+      "swing_lumped_mass_curve_utilization": 0.39377432195086504,
+      "swing_double_lumped_mass_curve_utilization": 0.4569687366421834,
+      "sampled_geometric_angle_min_deg": [
+        119.3213475371056,
+        61.33092194409518,
+        6.248778136397699
+      ],
+      "sampled_geometric_angle_max_deg": [
+        131.16196977786657,
+        76.50706275175133,
+        6.408304335229821
+      ],
+      "max_ik_residual_mm": 9.691545694847295e-07
+    },
+    {
+      "mass_kg": 2.0805541698242793,
+      "speed_m_s": 0.2,
+      "stride_world_mm": 80,
+      "cycle_s": 0.4,
+      "swing_s": 0.2,
+      "body_lowering_mm": 20,
+      "contact_torque_peak_kgfcm": {
+        "pitch": 6.126589141565701,
+        "knee": 9.505682548250068,
+        "roll": 5.5894863107018775
+      },
+      "stance_speed_peak_deg_s": {
+        "pitch": 57.44273763318779,
+        "knee": 35.16172392986482,
+        "roll": 9.365197911392897e-05
+      },
+      "swing_speed_peak_deg_s": {
+        "pitch": 159.5822817531007,
+        "knee": 148.44102662605292,
+        "roll": 3.2626510618847533
+      },
+      "swing_lumped_gravity_inertia_peak_kgfcm": {
+        "pitch": 1.5644561116213922,
+        "knee": 0.2072871664486597,
+        "roll": 0.6983332906331807
+      },
+      "contact_only_stance_curve_utilization": 0.63686325221498,
+      "contact_plus_absolute_leg_allowance_utilization": 0.6418728261328658,
+      "swing_lumped_mass_curve_utilization": 0.4018920711612568,
+      "swing_double_lumped_mass_curve_utilization": 0.46812658526039774,
+      "sampled_geometric_angle_min_deg": [
+        124.81639074370305,
+        57.137098789377916,
+        6.5193074802860025
+      ],
+      "sampled_geometric_angle_max_deg": [
+        137.10124115924816,
+        72.57532216339138,
+        6.693297919793274
+      ],
+      "max_ik_residual_mm": 9.95614745824104e-07
+    }
+  ],
+  "limitations": [
+    "A screen of prescribed kinematics and assumed forces, not dynamic balance or a feasible-contact solution.",
+    "Two diagonal point contacts with constant body velocity do not balance the torso throughout stance.",
+    "Lumped component centres and printed masses are assumed. No component rotational inertias or measured motor response.",
+    "Double lumped mass is a sensitivity case, not a proven upper bound on actual inertia.",
+    "Contact-plus-leg moment sum is an absolute allowance and can overcount some gravity contributions.",
+    "No thermal, power-supply, friction, compliance, foot impact, hardware clearance or durability validation."
+  ],
+  "test_ladder": [
+    "Weigh components, calibrate each servo and verify the printed horn/servo mounts first.",
+    "Bench one complete leg at real supply voltage through the candidate motions; measure response, current and temperature.",
+    "Four-feet-supported slow 50 mm crouch/rise, then 100 mm only after clearance and load tests.",
+    "Supported slow crawl and IMU stabilization; a numerical trot screen is not permission to run an unbalanced trajectory.",
+    "Develop a balanced trot at 0.10 m/s, then evaluate 0.15 and 0.20 m/s from measured evidence.",
+    "Treat 0.25 m/s as an optional later experiment; increase only when joint tracking, supply and thermal margins support it."
+  ],
+  "printed_mass_estimate_g": 522.554169824279,
+  "central_whole_robot_mass_estimate_g": 2080.554169824279
+}

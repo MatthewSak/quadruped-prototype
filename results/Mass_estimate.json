@@ -1,0 +1,995 @@
+{
+  "profile": "Same existing Dreamer profile on old/new:0.20mm,4walls,15%infill;supports off;priming/brim included.",
+  "summaries": {
+    "RevF": {
+      "groups": {
+        "chassis": {
+          "PLA_g": 177.58831852140528,
+          "PETG_g": 181.8848100985361,
+          "nominal_path_time_s": 33114.90851509589
+        },
+        "optional_top_covers": {
+          "PLA_g": 89.00011116529689,
+          "PETG_g": 91.15333966123148,
+          "nominal_path_time_s": 18414.323362168878
+        },
+        "roll_shields": {
+          "PLA_g": 43.768910409425104,
+          "PETG_g": 44.827835661266036,
+          "nominal_path_time_s": 9566.84463195067
+        },
+        "electronics_trays": {
+          "PLA_g": 60.472294576365854,
+          "PETG_g": 61.93533396127793,
+          "nominal_path_time_s": 12424.930822872848
+        },
+        "camera_mount": {
+          "PLA_g": 11.914037157403705,
+          "PETG_g": 12.20227999185702,
+          "nominal_path_time_s": 2170.708079362503
+        },
+        "leg_mounts": {
+          "PLA_g": 65.54556121241227,
+          "PETG_g": 67.13134091916417,
+          "nominal_path_time_s": 18785.591506492623
+        },
+        "moving_links": {
+          "PLA_g": 194.09257038325606,
+          "PETG_g": 198.78835837639934,
+          "nominal_path_time_s": 33102.317841534794
+        },
+        "feet": {
+          "PLA_g": 20.23041152979391,
+          "PETG_g": 20.71985697003086,
+          "nominal_path_time_s": 3712.341101331533
+        }
+      },
+      "covered_PLA_g": 662.612214955359,
+      "open_PLA_g": 573.6121037900622,
+      "optional_roof_PLA_g": 89.00011116529689
+    },
+    "RevG": {
+      "groups": {
+        "chassis": {
+          "PLA_g": 150.87635652466582,
+          "PETG_g": 154.5265909567142,
+          "nominal_path_time_s": 30303.783587995313
+        },
+        "roll_shields": {
+          "PLA_g": 35.9664630230875,
+          "PETG_g": 36.836619386549295,
+          "nominal_path_time_s": 8333.633230563893
+        },
+        "electronics_trays": {
+          "PLA_g": 53.835271557254664,
+          "PETG_g": 55.13773780460759,
+          "nominal_path_time_s": 11273.005778999352
+        },
+        "camera_mount": {
+          "PLA_g": 11.914037157403705,
+          "PETG_g": 12.20227999185702,
+          "nominal_path_time_s": 2170.708079362503
+        },
+        "leg_mounts": {
+          "PLA_g": 65.54556121241227,
+          "PETG_g": 67.13134091916417,
+          "nominal_path_time_s": 18785.591506492623
+        },
+        "moving_links": {
+          "PLA_g": 184.1860688196612,
+          "PETG_g": 188.64218338787882,
+          "nominal_path_time_s": 33160.35428853349
+        },
+        "feet": {
+          "PLA_g": 20.23041152979391,
+          "PETG_g": 20.71985697003086,
+          "nominal_path_time_s": 3712.341101331533
+        },
+        "optional_top_covers": {
+          "PLA_g": 55.50231452514867,
+          "PETG_g": 56.84511245720872,
+          "nominal_path_time_s": 12698.365271598188
+        }
+      },
+      "covered_PLA_g": 578.0564843494277,
+      "open_PLA_g": 522.554169824279,
+      "optional_roof_PLA_g": 55.50231452514867
+    }
+  },
+  "hardware_budget": [
+    {
+      "component": "12 DM996-family servos and stock horns",
+      "minimum_g": 660,
+      "central_g": 690,
+      "maximum_g": 720,
+      "basis": "12 x manufacturer 55 g; extra allowance for horns and unit variation",
+      "source": "https://www.diymore.cc/products/diymore-mg996r-metal-gear-high-speed-torque-servo-motor-digital-servo-55g-for-rc-helicopter-airplane-car-boat-robot-controls"
+    },
+    {
+      "component": "one Zeee 3S 5200 mAh battery",
+      "minimum_g": 330,
+      "central_g": 343,
+      "maximum_g": 380,
+      "basis": "132 x 43 x 25 mm soft pack manufacturer approximate mass343g; hardcase alternative380g",
+      "source": "https://zeeebattery.com/products/zeee-3s-lipo-battery-5200mah-11-1v-50c-xt60"
+    },
+    {
+      "component": "Pi4B, CanaKit case, fan, heatsinks and SD",
+      "minimum_g": 90,
+      "central_g": 115,
+      "maximum_g": 140,
+      "basis": "estimated complete assembly; bare Pi46g"
+    },
+    {
+      "component": "ESP32 and PCA9685",
+      "minimum_g": 20,
+      "central_g": 25,
+      "maximum_g": 30,
+      "basis": "comparable modules; exact units not weighed"
+    },
+    {
+      "component": "two servo UBECs and one5V regulator",
+      "minimum_g": 80,
+      "central_g": 105,
+      "maximum_g": 130,
+      "basis": "allowance; exact units not weighed"
+    },
+    {
+      "component": "WAGO connectors",
+      "minimum_g": 5,
+      "central_g": 10,
+      "maximum_g": 15,
+      "basis": "two modeled221-413 connectors plus allowance"
+    },
+    {
+      "component": "USB webcam",
+      "minimum_g": 40,
+      "central_g": 70,
+      "maximum_g": 100,
+      "basis": "allowance; model unselected"
+    },
+    {
+      "component": "additional wiring, XT60s, fuse and screws/nuts/standoffs",
+      "minimum_g": 150,
+      "central_g": 200,
+      "maximum_g": 250,
+      "basis": "allowance; built-in servo leads excluded to avoid double counting"
+    }
+  ],
+  "hardware_total_central_g": 1558,
+  "assembled_mass_estimate_g": {
+    "RevF_covered": 2220.612214955359,
+    "RevG_speed_open": 2080.554169824279,
+    "RevG_with_optional_covers": 2136.0564843494276
+  },
+  "saving_vs_covered_RevF_g": 140.05804513108,
+  "printed_reduction_percent": 21.137256749864758,
+  "assembled_reduction_percent": 6.307181604596172,
+  "parts": [
+    {
+      "revision": "RevF",
+      "name": "Chassis_rear",
+      "stl": "Chassis_rear.stl",
+      "group": "chassis",
+      "filament_mm": 26504.53229999709,
+      "PLA_g": 79.0510802350037,
+      "PETG_g": 80.96360636972153,
+      "nominal_path_time_s": 15085.577557590923
+    },
+    {
+      "revision": "RevF",
+      "name": "Chassis_front",
+      "stl": "Chassis_front.stl",
+      "group": "chassis",
+      "filament_mm": 29230.450599996857,
+      "PLA_g": 87.1812665672247,
+      "PETG_g": 89.29049075836724,
+      "nominal_path_time_s": 15853.363109472513
+    },
+    {
+      "revision": "RevF",
+      "name": "Chassis_splice_left",
+      "stl": "Chassis_splice_left.stl",
+      "group": "chassis",
+      "filament_mm": 1896.5529000000247,
+      "PLA_g": 5.656562951984155,
+      "PETG_g": 5.7934152814676425,
+      "nominal_path_time_s": 1085.0753614755063
+    },
+    {
+      "revision": "RevF",
+      "name": "Chassis_splice_right",
+      "stl": "Chassis_splice_right.stl",
+      "group": "chassis",
+      "filament_mm": 1910.918400000021,
+      "PLA_g": 5.69940876719274,
+      "PETG_g": 5.83729768897966,
+      "nominal_path_time_s": 1090.8924865569516
+    },
+    {
+      "revision": "RevF",
+      "name": "Vented_hood_rear",
+      "stl": "Vented_hood_rear.stl",
+      "group": "optional_top_covers",
+      "filament_mm": 15571.554499998183,
+      "PLA_g": 46.44293248529515,
+      "PETG_g": 47.566551819616805,
+      "nominal_path_time_s": 9601.965222106492
+    },
+    {
+      "revision": "RevF",
+      "name": "Vented_hood_front",
+      "stl": "Vented_hood_front.stl",
+      "group": "optional_top_covers",
+      "filament_mm": 14268.724899996943,
+      "PLA_g": 42.55717868000173,
+      "PETG_g": 43.58678784161468,
+      "nominal_path_time_s": 8812.358140062388
+    },
+    {
+      "revision": "RevF",
+      "name": "Right front side cover",
+      "stl": "Right_front_side_cover.stl",
+      "group": "roll_shields",
+      "filament_mm": 3733.928400000014,
+      "PLA_g": 11.136626377677773,
+      "PETG_g": 11.406060886815139,
+      "nominal_path_time_s": 2509.353666659208
+    },
+    {
+      "revision": "RevF",
+      "name": "Left front side cover",
+      "stl": "Left_front_side_cover.stl",
+      "group": "roll_shields",
+      "filament_mm": 3603.445800000044,
+      "PLA_g": 10.74745556096162,
+      "PETG_g": 11.007474647113918,
+      "nominal_path_time_s": 2297.0371561405414
+    },
+    {
+      "revision": "RevF",
+      "name": "Right rear side cover",
+      "stl": "Right_rear_side_cover.stl",
+      "group": "roll_shields",
+      "filament_mm": 3733.8630000000303,
+      "PLA_g": 11.136431318938852,
+      "PETG_g": 11.40586110891318,
+      "nominal_path_time_s": 2485.3912519735286
+    },
+    {
+      "revision": "RevF",
+      "name": "Left rear side cover",
+      "stl": "Left_rear_side_cover.stl",
+      "group": "roll_shields",
+      "filament_mm": 3603.761500000057,
+      "PLA_g": 10.74839715184686,
+      "PETG_g": 11.008439018423799,
+      "nominal_path_time_s": 2275.0625571773908
+    },
+    {
+      "revision": "RevF",
+      "name": "Battery_sled",
+      "stl": "Battery_sled.stl",
+      "group": "electronics_trays",
+      "filament_mm": 4160.204600000344,
+      "PLA_g": 12.408016255721472,
+      "PETG_g": 12.708210197392154,
+      "nominal_path_time_s": 2461.0365885517085
+    },
+    {
+      "revision": "RevF",
+      "name": "Pi_case_sled",
+      "stl": "Pi_case_sled.stl",
+      "group": "electronics_trays",
+      "filament_mm": 5459.0880000001935,
+      "PLA_g": 16.2820003240732,
+      "PETG_g": 16.67591968675239,
+      "nominal_path_time_s": 2876.326996893899
+    },
+    {
+      "revision": "RevF",
+      "name": "Rear_power_shelf_lower",
+      "stl": "Rear_power_shelf_lower.stl",
+      "group": "electronics_trays",
+      "filament_mm": 1446.8735999999983,
+      "PLA_g": 4.31537216914109,
+      "PETG_g": 4.419776334523536,
+      "nominal_path_time_s": 945.9900373539879
+    },
+    {
+      "revision": "RevF",
+      "name": "Rear_power_shelf_upper",
+      "stl": "Rear_power_shelf_upper.stl",
+      "group": "electronics_trays",
+      "filament_mm": 1446.8735999999983,
+      "PLA_g": 4.31537216914109,
+      "PETG_g": 4.419776334523536,
+      "nominal_path_time_s": 945.9900373539879
+    },
+    {
+      "revision": "RevF",
+      "name": "Rear_logic_supply_shelf",
+      "stl": "Rear_logic_supply_shelf.stl",
+      "group": "electronics_trays",
+      "filament_mm": 1446.8735999999983,
+      "PLA_g": 4.31537216914109,
+      "PETG_g": 4.419776334523536,
+      "nominal_path_time_s": 945.9900373539879
+    },
+    {
+      "revision": "RevF",
+      "name": "WAGO_5V_shelf",
+      "stl": "WAGO_5V_shelf.stl",
+      "group": "electronics_trays",
+      "filament_mm": 2462.3032000001494,
+      "PLA_g": 7.343941240802033,
+      "PETG_g": 7.521617238563373,
+      "nominal_path_time_s": 1833.9831513263791
+    },
+    {
+      "revision": "RevF",
+      "name": "Front_control_shelf_lower",
+      "stl": "Front_control_shelf_lower.stl",
+      "group": "electronics_trays",
+      "filament_mm": 1926.5766000000167,
+      "PLA_g": 5.746110124172939,
+      "PETG_g": 5.885128917499704,
+      "nominal_path_time_s": 1207.8069870194477
+    },
+    {
+      "revision": "RevF",
+      "name": "Front_control_shelf_upper",
+      "stl": "Front_control_shelf_upper.stl",
+      "group": "electronics_trays",
+      "filament_mm": 1926.5766000000167,
+      "PLA_g": 5.746110124172939,
+      "PETG_g": 5.885128917499704,
+      "nominal_path_time_s": 1207.8069870194477
+    },
+    {
+      "revision": "RevF",
+      "name": "Camera_carrier",
+      "stl": "Camera_carrier.stl",
+      "group": "camera_mount",
+      "filament_mm": 3994.5815000001335,
+      "PLA_g": 11.914037157403705,
+      "PETG_g": 12.20227999185702,
+      "nominal_path_time_s": 2170.708079362503
+    },
+    {
+      "revision": "RevF",
+      "name": "Front_right_Roll_saddle",
+      "stl": "Front_right_Roll_saddle.stl",
+      "group": "leg_mounts",
+      "filament_mm": 3169.13260000015,
+      "PLA_g": 9.452094932382764,
+      "PETG_g": 9.680774648488798,
+      "nominal_path_time_s": 2705.3226874803463
+    },
+    {
+      "revision": "RevF",
+      "name": "Front_left_Roll_saddle",
+      "stl": "Front_left_Roll_saddle.stl",
+      "group": "leg_mounts",
+      "filament_mm": 3172.612000000119,
+      "PLA_g": 9.462472415201702,
+      "PETG_g": 9.691403199440455,
+      "nominal_path_time_s": 2681.3611339996855
+    },
+    {
+      "revision": "RevF",
+      "name": "Rear_right_Roll_saddle",
+      "stl": "Rear_right_Roll_saddle.stl",
+      "group": "leg_mounts",
+      "filament_mm": 3168.5622000001313,
+      "PLA_g": 9.450393686133362,
+      "PETG_g": 9.679032243055943,
+      "nominal_path_time_s": 2670.730363736388
+    },
+    {
+      "revision": "RevF",
+      "name": "Rear_left_Roll_saddle",
+      "stl": "Rear_left_Roll_saddle.stl",
+      "group": "leg_mounts",
+      "filament_mm": 3186.879900000121,
+      "PLA_g": 9.505027133576615,
+      "PETG_g": 9.734987467453468,
+      "nominal_path_time_s": 2669.728701704291
+    },
+    {
+      "revision": "RevF",
+      "name": "Front_right_Roll_carrier",
+      "stl": "Front_right_Roll_carrier.stl",
+      "group": "leg_mounts",
+      "filament_mm": 2320.5359000000226,
+      "PLA_g": 6.921113247454983,
+      "PETG_g": 7.088559535699861,
+      "nominal_path_time_s": 2011.4674988438383
+    },
+    {
+      "revision": "RevF",
+      "name": "Front_left_Roll_carrier",
+      "stl": "Front_left_Roll_carrier.stl",
+      "group": "leg_mounts",
+      "filament_mm": 2320.991600000045,
+      "PLA_g": 6.922472395273819,
+      "PETG_g": 7.089951566127218,
+      "nominal_path_time_s": 2024.445143584434
+    },
+    {
+      "revision": "RevF",
+      "name": "Rear_right_Roll_carrier",
+      "stl": "Rear_right_Roll_carrier.stl",
+      "group": "leg_mounts",
+      "filament_mm": 2317.6461000000418,
+      "PLA_g": 6.912494275836243,
+      "PETG_g": 7.079732040574218,
+      "nominal_path_time_s": 2006.2691646929159
+    },
+    {
+      "revision": "RevF",
+      "name": "Rear_left_Roll_carrier",
+      "stl": "Rear_left_Roll_carrier.stl",
+      "group": "leg_mounts",
+      "filament_mm": 2319.9927000000384,
+      "PLA_g": 6.919493126552777,
+      "PETG_g": 7.086900218324215,
+      "nominal_path_time_s": 2016.2668124507238
+    },
+    {
+      "revision": "RevF",
+      "name": "Front_right_Upper_leg",
+      "stl": "Front_right_Upper_leg.stl",
+      "group": "moving_links",
+      "filament_mm": 7535.6023000001605,
+      "PLA_g": 22.475307064235825,
+      "PETG_g": 23.019064493209275,
+      "nominal_path_time_s": 3791.1197583206927
+    },
+    {
+      "revision": "RevF",
+      "name": "Front_left_Upper_leg",
+      "stl": "Front_left_Upper_leg.stl",
+      "group": "moving_links",
+      "filament_mm": 7561.254499999998,
+      "PLA_g": 22.551816021173416,
+      "PETG_g": 23.09742447329858,
+      "nominal_path_time_s": 3795.1854537822855
+    },
+    {
+      "revision": "RevF",
+      "name": "Rear_right_Upper_leg",
+      "stl": "Rear_right_Upper_leg.stl",
+      "group": "moving_links",
+      "filament_mm": 7489.586899999959,
+      "PLA_g": 22.33806385479945,
+      "PETG_g": 22.8785008835446,
+      "nominal_path_time_s": 3738.148685383623
+    },
+    {
+      "revision": "RevF",
+      "name": "Rear_left_Upper_leg",
+      "stl": "Rear_left_Upper_leg.stl",
+      "group": "moving_links",
+      "filament_mm": 7536.604999999889,
+      "PLA_g": 22.47829766664423,
+      "PETG_g": 23.022127448901756,
+      "nominal_path_time_s": 3749.244408887988
+    },
+    {
+      "revision": "RevF",
+      "name": "Front_right_Lower_leg",
+      "stl": "Front_right_Lower_leg.stl",
+      "group": "moving_links",
+      "filament_mm": 8732.42640000031,
+      "PLA_g": 26.044894215800397,
+      "PETG_g": 26.67501262424718,
+      "nominal_path_time_s": 4480.96980712092
+    },
+    {
+      "revision": "RevF",
+      "name": "Front_left_Lower_leg",
+      "stl": "Front_left_Lower_leg.stl",
+      "group": "moving_links",
+      "filament_mm": 8738.529500000317,
+      "PLA_g": 26.06309701380951,
+      "PETG_g": 26.69365581253071,
+      "nominal_path_time_s": 4474.031119779976
+    },
+    {
+      "revision": "RevF",
+      "name": "Rear_right_Lower_leg",
+      "stl": "Rear_right_Lower_leg.stl",
+      "group": "moving_links",
+      "filament_mm": 8746.171400000343,
+      "PLA_g": 26.08588935902852,
+      "PETG_g": 26.71699958545663,
+      "nominal_path_time_s": 4524.2353840408505
+    },
+    {
+      "revision": "RevF",
+      "name": "Rear_left_Lower_leg",
+      "stl": "Rear_left_Lower_leg.stl",
+      "group": "moving_links",
+      "filament_mm": 8735.883500000193,
+      "PLA_g": 26.055205187764663,
+      "PETG_g": 26.685573055210583,
+      "nominal_path_time_s": 4549.383224218463
+    },
+    {
+      "revision": "RevF",
+      "name": "Front_right_Foot",
+      "stl": "Front_right_Foot.stl",
+      "group": "feet",
+      "filament_mm": 1684.2662999999798,
+      "PLA_g": 5.023407653883628,
+      "PETG_g": 5.144941710025974,
+      "nominal_path_time_s": 919.9237193432941
+    },
+    {
+      "revision": "RevF",
+      "name": "Front_left_Foot",
+      "stl": "Front_left_Foot.stl",
+      "group": "feet",
+      "filament_mm": 1717.4974999999886,
+      "PLA_g": 5.12252135367551,
+      "PETG_g": 5.246453321909595,
+      "nominal_path_time_s": 907.0584570714782
+    },
+    {
+      "revision": "RevF",
+      "name": "Rear_right_Foot",
+      "stl": "Rear_right_Foot.stl",
+      "group": "feet",
+      "filament_mm": 1683.7667999999926,
+      "PLA_g": 5.021917870395678,
+      "PETG_g": 5.143415883389122,
+      "nominal_path_time_s": 939.4556837784033
+    },
+    {
+      "revision": "RevF",
+      "name": "Rear_left_Foot",
+      "stl": "Rear_left_Foot.stl",
+      "group": "feet",
+      "filament_mm": 1697.3949999999832,
+      "PLA_g": 5.062564651839094,
+      "PETG_g": 5.185046054706168,
+      "nominal_path_time_s": 945.9032411383572
+    },
+    {
+      "revision": "RevG",
+      "name": "Chassis_rear",
+      "stl": "Chassis_rear.stl",
+      "group": "chassis",
+      "optional": false,
+      "filament_mm": 20633.09590000208,
+      "PLA_g": 61.53923038618454,
+      "PETG_g": 63.028082734237394,
+      "nominal_path_time_s": 12951.480611220653
+    },
+    {
+      "revision": "RevG",
+      "name": "Chassis_front",
+      "stl": "Chassis_front.stl",
+      "group": "chassis",
+      "optional": false,
+      "filament_mm": 26145.80370000199,
+      "PLA_g": 77.98115441930439,
+      "PETG_g": 79.8677952520295,
+      "nominal_path_time_s": 15176.335128742203
+    },
+    {
+      "revision": "RevG",
+      "name": "Chassis_splice_left",
+      "stl": "Chassis_splice_left.stl",
+      "group": "chassis",
+      "optional": false,
+      "filament_mm": 1896.5529000000247,
+      "PLA_g": 5.656562951984155,
+      "PETG_g": 5.7934152814676425,
+      "nominal_path_time_s": 1085.0753614755063
+    },
+    {
+      "revision": "RevG",
+      "name": "Chassis_splice_right",
+      "stl": "Chassis_splice_right.stl",
+      "group": "chassis",
+      "optional": false,
+      "filament_mm": 1910.918400000021,
+      "PLA_g": 5.69940876719274,
+      "PETG_g": 5.83729768897966,
+      "nominal_path_time_s": 1090.8924865569516
+    },
+    {
+      "revision": "RevG",
+      "name": "Right front side cover",
+      "stl": "Right_front_side_cover.stl",
+      "group": "roll_shields",
+      "optional": false,
+      "filament_mm": 3118.9570999999983,
+      "PLA_g": 9.302444018665495,
+      "PETG_g": 9.527503148149338,
+      "nominal_path_time_s": 2234.188985804072
+    },
+    {
+      "revision": "RevG",
+      "name": "Left front side cover",
+      "stl": "Left_front_side_cover.stl",
+      "group": "roll_shields",
+      "optional": false,
+      "filament_mm": 2910.2833000000187,
+      "PLA_g": 8.680064075490897,
+      "PETG_g": 8.890065625704386,
+      "nominal_path_time_s": 1949.600186268624
+    },
+    {
+      "revision": "RevG",
+      "name": "Right rear side cover",
+      "stl": "Right_rear_side_cover.stl",
+      "group": "roll_shields",
+      "optional": false,
+      "filament_mm": 3118.8075000000104,
+      "PLA_g": 9.301997829256516,
+      "PETG_g": 9.527046163835303,
+      "nominal_path_time_s": 2216.6946241654177
+    },
+    {
+      "revision": "RevG",
+      "name": "Left rear side cover",
+      "stl": "Left_rear_side_cover.stl",
+      "group": "roll_shields",
+      "optional": false,
+      "filament_mm": 2910.917999999973,
+      "PLA_g": 8.681957099674595,
+      "PETG_g": 8.892004448860272,
+      "nominal_path_time_s": 1933.1494343257798
+    },
+    {
+      "revision": "RevG",
+      "name": "Battery_sled",
+      "stl": "Battery_sled.stl",
+      "group": "electronics_trays",
+      "optional": false,
+      "filament_mm": 4103.247900000333,
+      "PLA_g": 12.23814007716229,
+      "PETG_g": 12.534224111287186,
+      "nominal_path_time_s": 2447.0861300128195
+    },
+    {
+      "revision": "RevG",
+      "name": "Pi_case_sled",
+      "stl": "Pi_case_sled.stl",
+      "group": "electronics_trays",
+      "optional": false,
+      "filament_mm": 4452.141600000253,
+      "PLA_g": 13.27873281654762,
+      "PETG_g": 13.599992481464096,
+      "nominal_path_time_s": 2393.3888698591354
+    },
+    {
+      "revision": "RevG",
+      "name": "Rear_power_shelf_lower",
+      "stl": "Rear_power_shelf_lower.stl",
+      "group": "electronics_trays",
+      "optional": false,
+      "filament_mm": 1346.7531999999992,
+      "PLA_g": 4.016758117628042,
+      "PETG_g": 4.11393774950614,
+      "nominal_path_time_s": 892.9418836822155
+    },
+    {
+      "revision": "RevG",
+      "name": "Rear_power_shelf_upper",
+      "stl": "Rear_power_shelf_upper.stl",
+      "group": "electronics_trays",
+      "optional": false,
+      "filament_mm": 1346.7531999999992,
+      "PLA_g": 4.016758117628042,
+      "PETG_g": 4.11393774950614,
+      "nominal_path_time_s": 892.9418836822155
+    },
+    {
+      "revision": "RevG",
+      "name": "Rear_logic_supply_shelf",
+      "stl": "Rear_logic_supply_shelf.stl",
+      "group": "electronics_trays",
+      "optional": false,
+      "filament_mm": 1346.7531999999992,
+      "PLA_g": 4.016758117628042,
+      "PETG_g": 4.11393774950614,
+      "nominal_path_time_s": 892.9418836822155
+    },
+    {
+      "revision": "RevG",
+      "name": "WAGO_5V_shelf",
+      "stl": "WAGO_5V_shelf.stl",
+      "group": "electronics_trays",
+      "optional": false,
+      "filament_mm": 2404.531800000145,
+      "PLA_g": 7.1716351791444435,
+      "PETG_g": 7.345142481865681,
+      "nominal_path_time_s": 1814.3593204891754
+    },
+    {
+      "revision": "RevG",
+      "name": "Front_control_shelf_lower",
+      "stl": "Front_control_shelf_lower.stl",
+      "group": "electronics_trays",
+      "optional": false,
+      "filament_mm": 1524.9519000000014,
+      "PLA_g": 4.548244565758087,
+      "PETG_g": 4.658282740736105,
+      "nominal_path_time_s": 969.6729037957892
+    },
+    {
+      "revision": "RevG",
+      "name": "Front_control_shelf_upper",
+      "stl": "Front_control_shelf_upper.stl",
+      "group": "electronics_trays",
+      "optional": false,
+      "filament_mm": 1524.9519000000014,
+      "PLA_g": 4.548244565758087,
+      "PETG_g": 4.658282740736105,
+      "nominal_path_time_s": 969.6729037957892
+    },
+    {
+      "revision": "RevG",
+      "name": "Camera_carrier",
+      "stl": "Camera_carrier.stl",
+      "group": "camera_mount",
+      "optional": false,
+      "filament_mm": 3994.5815000001335,
+      "PLA_g": 11.914037157403705,
+      "PETG_g": 12.20227999185702,
+      "nominal_path_time_s": 2170.708079362503
+    },
+    {
+      "revision": "RevG",
+      "name": "Front_right_Roll_saddle",
+      "stl": "Front_right_Roll_saddle.stl",
+      "group": "leg_mounts",
+      "optional": false,
+      "filament_mm": 3169.13260000015,
+      "PLA_g": 9.452094932382764,
+      "PETG_g": 9.680774648488798,
+      "nominal_path_time_s": 2705.3226874803463
+    },
+    {
+      "revision": "RevG",
+      "name": "Front_left_Roll_saddle",
+      "stl": "Front_left_Roll_saddle.stl",
+      "group": "leg_mounts",
+      "optional": false,
+      "filament_mm": 3172.612000000119,
+      "PLA_g": 9.462472415201702,
+      "PETG_g": 9.691403199440455,
+      "nominal_path_time_s": 2681.3611339996855
+    },
+    {
+      "revision": "RevG",
+      "name": "Rear_right_Roll_saddle",
+      "stl": "Rear_right_Roll_saddle.stl",
+      "group": "leg_mounts",
+      "optional": false,
+      "filament_mm": 3168.5622000001313,
+      "PLA_g": 9.450393686133362,
+      "PETG_g": 9.679032243055943,
+      "nominal_path_time_s": 2670.730363736388
+    },
+    {
+      "revision": "RevG",
+      "name": "Rear_left_Roll_saddle",
+      "stl": "Rear_left_Roll_saddle.stl",
+      "group": "leg_mounts",
+      "optional": false,
+      "filament_mm": 3186.879900000121,
+      "PLA_g": 9.505027133576615,
+      "PETG_g": 9.734987467453468,
+      "nominal_path_time_s": 2669.728701704291
+    },
+    {
+      "revision": "RevG",
+      "name": "Front_right_Roll_carrier",
+      "stl": "Front_right_Roll_carrier.stl",
+      "group": "leg_mounts",
+      "optional": false,
+      "filament_mm": 2320.5359000000226,
+      "PLA_g": 6.921113247454983,
+      "PETG_g": 7.088559535699861,
+      "nominal_path_time_s": 2011.4674988438383
+    },
+    {
+      "revision": "RevG",
+      "name": "Front_left_Roll_carrier",
+      "stl": "Front_left_Roll_carrier.stl",
+      "group": "leg_mounts",
+      "optional": false,
+      "filament_mm": 2320.991600000045,
+      "PLA_g": 6.922472395273819,
+      "PETG_g": 7.089951566127218,
+      "nominal_path_time_s": 2024.445143584434
+    },
+    {
+      "revision": "RevG",
+      "name": "Rear_right_Roll_carrier",
+      "stl": "Rear_right_Roll_carrier.stl",
+      "group": "leg_mounts",
+      "optional": false,
+      "filament_mm": 2317.6461000000418,
+      "PLA_g": 6.912494275836243,
+      "PETG_g": 7.079732040574218,
+      "nominal_path_time_s": 2006.2691646929159
+    },
+    {
+      "revision": "RevG",
+      "name": "Rear_left_Roll_carrier",
+      "stl": "Rear_left_Roll_carrier.stl",
+      "group": "leg_mounts",
+      "optional": false,
+      "filament_mm": 2319.9927000000384,
+      "PLA_g": 6.919493126552777,
+      "PETG_g": 7.086900218324215,
+      "nominal_path_time_s": 2016.2668124507238
+    },
+    {
+      "revision": "RevG",
+      "name": "Front_right_Upper_leg",
+      "stl": "Front_right_Upper_leg.stl",
+      "group": "moving_links",
+      "optional": false,
+      "filament_mm": 7022.496500000167,
+      "PLA_g": 20.94494360391361,
+      "PETG_g": 21.45167611045991,
+      "nominal_path_time_s": 3761.79928841426
+    },
+    {
+      "revision": "RevG",
+      "name": "Front_left_Upper_leg",
+      "stl": "Front_left_Upper_leg.stl",
+      "group": "moving_links",
+      "optional": false,
+      "filament_mm": 7050.521000000008,
+      "PLA_g": 21.02852806309057,
+      "PETG_g": 21.537282774294376,
+      "nominal_path_time_s": 3784.922726972079
+    },
+    {
+      "revision": "RevG",
+      "name": "Rear_right_Upper_leg",
+      "stl": "Rear_right_Upper_leg.stl",
+      "group": "moving_links",
+      "optional": false,
+      "filament_mm": 6980.642599999947,
+      "PLA_g": 20.82011227432756,
+      "PETG_g": 21.32382466806129,
+      "nominal_path_time_s": 3733.3188351798344
+    },
+    {
+      "revision": "RevG",
+      "name": "Rear_left_Upper_leg",
+      "stl": "Rear_left_Upper_leg.stl",
+      "group": "moving_links",
+      "optional": false,
+      "filament_mm": 6989.458399999895,
+      "PLA_g": 20.846405834434325,
+      "PETG_g": 21.350754362686768,
+      "nominal_path_time_s": 3736.017341346258
+    },
+    {
+      "revision": "RevG",
+      "name": "Front_right_Lower_leg",
+      "stl": "Front_right_Lower_leg.stl",
+      "group": "moving_links",
+      "optional": false,
+      "filament_mm": 8428.274300000368,
+      "PLA_g": 25.137745514265195,
+      "PETG_g": 25.745916776707094,
+      "nominal_path_time_s": 4518.224022780304
+    },
+    {
+      "revision": "RevG",
+      "name": "Front_left_Lower_leg",
+      "stl": "Front_left_Lower_leg.stl",
+      "group": "moving_links",
+      "optional": false,
+      "filament_mm": 8417.618900000285,
+      "PLA_g": 25.105965256050915,
+      "PETG_g": 25.713367641277955,
+      "nominal_path_time_s": 4521.087535775362
+    },
+    {
+      "revision": "RevG",
+      "name": "Rear_right_Lower_leg",
+      "stl": "Rear_right_Lower_leg.stl",
+      "group": "moving_links",
+      "optional": false,
+      "filament_mm": 8423.543900000355,
+      "PLA_g": 25.123636861989723,
+      "PETG_g": 25.731466786070122,
+      "nominal_path_time_s": 4557.8258880967705
+    },
+    {
+      "revision": "RevG",
+      "name": "Rear_left_Lower_leg",
+      "stl": "Rear_left_Lower_leg.stl",
+      "group": "moving_links",
+      "optional": false,
+      "filament_mm": 8442.016200000238,
+      "PLA_g": 25.1787314115893,
+      "PETG_g": 25.787894268321303,
+      "nominal_path_time_s": 4547.1586499686255
+    },
+    {
+      "revision": "RevG",
+      "name": "Front_right_Foot",
+      "stl": "Front_right_Foot.stl",
+      "group": "feet",
+      "optional": false,
+      "filament_mm": 1684.2662999999798,
+      "PLA_g": 5.023407653883628,
+      "PETG_g": 5.144941710025974,
+      "nominal_path_time_s": 919.9237193432941
+    },
+    {
+      "revision": "RevG",
+      "name": "Front_left_Foot",
+      "stl": "Front_left_Foot.stl",
+      "group": "feet",
+      "optional": false,
+      "filament_mm": 1717.4974999999886,
+      "PLA_g": 5.12252135367551,
+      "PETG_g": 5.246453321909595,
+      "nominal_path_time_s": 907.0584570714782
+    },
+    {
+      "revision": "RevG",
+      "name": "Rear_right_Foot",
+      "stl": "Rear_right_Foot.stl",
+      "group": "feet",
+      "optional": false,
+      "filament_mm": 1683.7667999999926,
+      "PLA_g": 5.021917870395678,
+      "PETG_g": 5.143415883389122,
+      "nominal_path_time_s": 939.4556837784033
+    },
+    {
+      "revision": "RevG",
+      "name": "Rear_left_Foot",
+      "stl": "Rear_left_Foot.stl",
+      "group": "feet",
+      "optional": false,
+      "filament_mm": 1697.3949999999832,
+      "PLA_g": 5.062564651839094,
+      "PETG_g": 5.185046054706168,
+      "nominal_path_time_s": 945.9032411383572
+    },
+    {
+      "revision": "RevG",
+      "name": "Vented_hood_rear",
+      "stl": "Vented_hood_rear.stl",
+      "group": "optional_top_covers",
+      "optional": true,
+      "filament_mm": 10015.921799999509,
+      "PLA_g": 29.872982812051763,
+      "PETG_g": 30.59571626718205,
+      "nominal_path_time_s": 6818.163456021366
+    },
+    {
+      "revision": "RevG",
+      "name": "Vented_hood_front",
+      "stl": "Vented_hood_front.stl",
+      "group": "optional_top_covers",
+      "optional": true,
+      "filament_mm": 8593.095099999993,
+      "PLA_g": 25.629331713096906,
+      "PETG_g": 26.249396190026673,
+      "nominal_path_time_s": 5880.201815576822
+    }
+  ],
+  "limitations": [
+    "Hardware is partly estimated, not weighed.",
+    "Nominal path time omits acceleration/heating and is not a printer runtime prediction.",
+    "Supports excluded; inspect and add them in the actual slicer.",
+    "Material reduction is not proof of adequate printed strength or walking endurance."
+  ]
+}

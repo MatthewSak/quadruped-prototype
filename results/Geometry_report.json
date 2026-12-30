@@ -1,0 +1,537 @@
+{
+  "revision": "DM996 Speed RevG",
+  "nominal_body_mm": [
+    360,
+    128,
+    74
+  ],
+  "kinematics": {
+    "upper_link_mm": 108,
+    "lower_link_mm": 116,
+    "thigh_angle_deg": 118.0,
+    "shin_angle_deg": 74.0,
+    "inward_roll_deg": 6.0,
+    "nominal_hip_to_ankle_x_mm": -18.72899550610432,
+    "nominal_knee_vertical_force_lever_mm": 31.973933274771902,
+    "nominal_roll_vertical_force_lever_mm": 26.66783178356976,
+    "hip_to_ankle_vertical_mm": 208.82551281688305,
+    "revision": "Rev G open-rib midspans",
+    "midspan_depth_mm": 6.0,
+    "joint_centres_changed": false,
+    "horn_pair_spacing_mm": 15.0
+  },
+  "printed_parts": [
+    {
+      "name": "Chassis_rear",
+      "file": "Chassis_rear.stl",
+      "cad_volume_cm3": 60.40238324100257,
+      "dimensions_mm": [
+        179.36,
+        128.0,
+        47.0
+      ],
+      "components": 1,
+      "status": "Error.NoError",
+      "dropped_zero_area_facets": 0
+    },
+    {
+      "name": "Chassis_front",
+      "file": "Chassis_front.stl",
+      "cad_volume_cm3": 87.18893156876253,
+      "dimensions_mm": [
+        180.0,
+        128.0,
+        46.167
+      ],
+      "components": 1,
+      "status": "Error.NoError",
+      "dropped_zero_area_facets": 0
+    },
+    {
+      "name": "Chassis_splice_left",
+      "file": "Chassis_splice_left.stl",
+      "cad_volume_cm3": 6.53940886156045,
+      "dimensions_mm": [
+        52.0,
+        21.8,
+        6.2
+      ],
+      "components": 1,
+      "status": "Error.NoError",
+      "dropped_zero_area_facets": 0
+    },
+    {
+      "name": "Chassis_splice_right",
+      "file": "Chassis_splice_right.stl",
+      "cad_volume_cm3": 6.53940886156045,
+      "dimensions_mm": [
+        52.0,
+        21.8,
+        6.2
+      ],
+      "components": 1,
+      "status": "Error.NoError",
+      "dropped_zero_area_facets": 0
+    },
+    {
+      "name": "Right front side cover",
+      "file": "Right_front_side_cover.stl",
+      "cad_volume_cm3": 6.363251836102124,
+      "dimensions_mm": [
+        59.0,
+        70.633,
+        34.5
+      ],
+      "components": 1,
+      "status": "Error.NoError",
+      "dropped_zero_area_facets": 0
+    },
+    {
+      "name": "Left front side cover",
+      "file": "Left_front_side_cover.stl",
+      "cad_volume_cm3": 6.3632518361021235,
+      "dimensions_mm": [
+        59.0,
+        70.633,
+        34.5
+      ],
+      "components": 1,
+      "status": "Error.NoError",
+      "dropped_zero_area_facets": 0
+    },
+    {
+      "name": "Right rear side cover",
+      "file": "Right_rear_side_cover.stl",
+      "cad_volume_cm3": 6.363251836102125,
+      "dimensions_mm": [
+        59.0,
+        70.633,
+        34.5
+      ],
+      "components": 1,
+      "status": "Error.NoError",
+      "dropped_zero_area_facets": 0
+    },
+    {
+      "name": "Left rear side cover",
+      "file": "Left_rear_side_cover.stl",
+      "cad_volume_cm3": 6.3632518361021235,
+      "dimensions_mm": [
+        59.0,
+        70.633,
+        34.5
+      ],
+      "components": 1,
+      "status": "Error.NoError",
+      "dropped_zero_area_facets": 0
+    },
+    {
+      "name": "Battery_sled",
+      "file": "Battery_sled.stl",
+      "cad_volume_cm3": 10.766792098844949,
+      "dimensions_mm": [
+        138.7,
+        67.0,
+        7.5
+      ],
+      "components": 1,
+      "status": "Error.NoError",
+      "dropped_zero_area_facets": 0
+    },
+    {
+      "name": "Pi_case_sled",
+      "file": "Pi_case_sled.stl",
+      "cad_volume_cm3": 13.22525101091395,
+      "dimensions_mm": [
+        130.0,
+        88.0,
+        6.8
+      ],
+      "components": 1,
+      "status": "Error.NoError",
+      "dropped_zero_area_facets": 0
+    },
+    {
+      "name": "Rear_power_shelf_lower",
+      "file": "Rear_power_shelf_lower.stl",
+      "cad_volume_cm3": 3.0806686599155437,
+      "dimensions_mm": [
+        38.0,
+        68.0,
+        2.6
+      ],
+      "components": 1,
+      "status": "Error.NoError",
+      "dropped_zero_area_facets": 0
+    },
+    {
+      "name": "Rear_power_shelf_upper",
+      "file": "Rear_power_shelf_upper.stl",
+      "cad_volume_cm3": 3.0806686599155477,
+      "dimensions_mm": [
+        38.0,
+        68.0,
+        2.6
+      ],
+      "components": 1,
+      "status": "Error.NoError",
+      "dropped_zero_area_facets": 0
+    },
+    {
+      "name": "Rear_logic_supply_shelf",
+      "file": "Rear_logic_supply_shelf.stl",
+      "cad_volume_cm3": 3.0806686599155477,
+      "dimensions_mm": [
+        38.0,
+        68.0,
+        2.6
+      ],
+      "components": 1,
+      "status": "Error.NoError",
+      "dropped_zero_area_facets": 0
+    },
+    {
+      "name": "WAGO_5V_shelf",
+      "file": "WAGO_5V_shelf.stl",
+      "cad_volume_cm3": 6.300209983752763,
+      "dimensions_mm": [
+        38.0,
+        68.0,
+        12.2
+      ],
+      "components": 1,
+      "status": "Error.NoError",
+      "dropped_zero_area_facets": 0
+    },
+    {
+      "name": "Front_control_shelf_lower",
+      "file": "Front_control_shelf_lower.stl",
+      "cad_volume_cm3": 3.6431150472064324,
+      "dimensions_mm": [
+        42.0,
+        72.0,
+        2.8
+      ],
+      "components": 1,
+      "status": "Error.NoError",
+      "dropped_zero_area_facets": 0
+    },
+    {
+      "name": "Front_control_shelf_upper",
+      "file": "Front_control_shelf_upper.stl",
+      "cad_volume_cm3": 3.6431150472064258,
+      "dimensions_mm": [
+        42.0,
+        72.0,
+        2.8
+      ],
+      "components": 1,
+      "status": "Error.NoError",
+      "dropped_zero_area_facets": 0
+    },
+    {
+      "name": "Camera_carrier",
+      "file": "Camera_carrier.stl",
+      "cad_volume_cm3": 12.93859689396215,
+      "dimensions_mm": [
+        28.5,
+        54.0,
+        29.0
+      ],
+      "components": 1,
+      "status": "Error.NoError",
+      "dropped_zero_area_facets": 0
+    },
+    {
+      "name": "Front_right_Roll_saddle",
+      "file": "Front_right_Roll_saddle.stl",
+      "cad_volume_cm3": 7.604549332729546,
+      "dimensions_mm": [
+        57.55,
+        29.475,
+        55.4
+      ],
+      "components": 1,
+      "status": "Error.NoError",
+      "dropped_zero_area_facets": 0
+    },
+    {
+      "name": "Front_left_Roll_saddle",
+      "file": "Front_left_Roll_saddle.stl",
+      "cad_volume_cm3": 7.604549332729546,
+      "dimensions_mm": [
+        57.55,
+        29.475,
+        55.4
+      ],
+      "components": 1,
+      "status": "Error.NoError",
+      "dropped_zero_area_facets": 0
+    },
+    {
+      "name": "Rear_right_Roll_saddle",
+      "file": "Rear_right_Roll_saddle.stl",
+      "cad_volume_cm3": 7.604549332729546,
+      "dimensions_mm": [
+        57.55,
+        29.475,
+        55.4
+      ],
+      "components": 1,
+      "status": "Error.NoError",
+      "dropped_zero_area_facets": 0
+    },
+    {
+      "name": "Rear_left_Roll_saddle",
+      "file": "Rear_left_Roll_saddle.stl",
+      "cad_volume_cm3": 7.604549332729546,
+      "dimensions_mm": [
+        57.55,
+        29.475,
+        55.4
+      ],
+      "components": 1,
+      "status": "Error.NoError",
+      "dropped_zero_area_facets": 0
+    },
+    {
+      "name": "Front_right_Roll_carrier",
+      "file": "Front_right_Roll_carrier.stl",
+      "cad_volume_cm3": 6.540120385911815,
+      "dimensions_mm": [
+        77.237,
+        20.8,
+        47.942
+      ],
+      "components": 1,
+      "status": "Error.NoError",
+      "dropped_zero_area_facets": 0
+    },
+    {
+      "name": "Front_left_Roll_carrier",
+      "file": "Front_left_Roll_carrier.stl",
+      "cad_volume_cm3": 6.540120385911815,
+      "dimensions_mm": [
+        77.237,
+        20.8,
+        47.942
+      ],
+      "components": 1,
+      "status": "Error.NoError",
+      "dropped_zero_area_facets": 0
+    },
+    {
+      "name": "Rear_right_Roll_carrier",
+      "file": "Rear_right_Roll_carrier.stl",
+      "cad_volume_cm3": 6.540120385911815,
+      "dimensions_mm": [
+        77.237,
+        20.8,
+        47.942
+      ],
+      "components": 1,
+      "status": "Error.NoError",
+      "dropped_zero_area_facets": 0
+    },
+    {
+      "name": "Rear_left_Roll_carrier",
+      "file": "Rear_left_Roll_carrier.stl",
+      "cad_volume_cm3": 6.540120385911815,
+      "dimensions_mm": [
+        77.237,
+        20.8,
+        47.942
+      ],
+      "components": 1,
+      "status": "Error.NoError",
+      "dropped_zero_area_facets": 0
+    },
+    {
+      "name": "Front_right_Upper_leg",
+      "file": "Front_right_Upper_leg.stl",
+      "cad_volume_cm3": 27.602840685835428,
+      "dimensions_mm": [
+        78.514,
+        121.491,
+        40.52
+      ],
+      "components": 1,
+      "status": "Error.NoError",
+      "dropped_zero_area_facets": 0
+    },
+    {
+      "name": "Front_left_Upper_leg",
+      "file": "Front_left_Upper_leg.stl",
+      "cad_volume_cm3": 27.602840685835428,
+      "dimensions_mm": [
+        78.514,
+        121.491,
+        40.52
+      ],
+      "components": 1,
+      "status": "Error.NoError",
+      "dropped_zero_area_facets": 0
+    },
+    {
+      "name": "Rear_right_Upper_leg",
+      "file": "Rear_right_Upper_leg.stl",
+      "cad_volume_cm3": 27.602840685835428,
+      "dimensions_mm": [
+        78.514,
+        121.491,
+        40.52
+      ],
+      "components": 1,
+      "status": "Error.NoError",
+      "dropped_zero_area_facets": 0
+    },
+    {
+      "name": "Rear_left_Upper_leg",
+      "file": "Rear_left_Upper_leg.stl",
+      "cad_volume_cm3": 27.602840685835428,
+      "dimensions_mm": [
+        78.514,
+        121.491,
+        40.52
+      ],
+      "components": 1,
+      "status": "Error.NoError",
+      "dropped_zero_area_facets": 0
+    },
+    {
+      "name": "Front_right_Lower_leg",
+      "file": "Front_right_Lower_leg.stl",
+      "cad_volume_cm3": 25.81319844736002,
+      "dimensions_mm": [
+        135.32,
+        76.454,
+        21.8
+      ],
+      "components": 1,
+      "status": "Error.NoError",
+      "dropped_zero_area_facets": 0
+    },
+    {
+      "name": "Front_left_Lower_leg",
+      "file": "Front_left_Lower_leg.stl",
+      "cad_volume_cm3": 25.81319844736002,
+      "dimensions_mm": [
+        135.32,
+        76.454,
+        21.8
+      ],
+      "components": 1,
+      "status": "Error.NoError",
+      "dropped_zero_area_facets": 0
+    },
+    {
+      "name": "Rear_right_Lower_leg",
+      "file": "Rear_right_Lower_leg.stl",
+      "cad_volume_cm3": 25.81319844736002,
+      "dimensions_mm": [
+        135.32,
+        76.454,
+        21.8
+      ],
+      "components": 1,
+      "status": "Error.NoError",
+      "dropped_zero_area_facets": 0
+    },
+    {
+      "name": "Rear_left_Lower_leg",
+      "file": "Rear_left_Lower_leg.stl",
+      "cad_volume_cm3": 25.81319844736002,
+      "dimensions_mm": [
+        135.32,
+        76.454,
+        21.8
+      ],
+      "components": 1,
+      "status": "Error.NoError",
+      "dropped_zero_area_facets": 0
+    },
+    {
+      "name": "Front_right_Foot",
+      "file": "Front_right_Foot.stl",
+      "cad_volume_cm3": 5.501060258276729,
+      "dimensions_mm": [
+        24.178,
+        22.457,
+        20.0
+      ],
+      "components": 1,
+      "status": "Error.NoError",
+      "dropped_zero_area_facets": 0
+    },
+    {
+      "name": "Front_left_Foot",
+      "file": "Front_left_Foot.stl",
+      "cad_volume_cm3": 5.501060258276729,
+      "dimensions_mm": [
+        24.178,
+        22.457,
+        20.0
+      ],
+      "components": 1,
+      "status": "Error.NoError",
+      "dropped_zero_area_facets": 0
+    },
+    {
+      "name": "Rear_right_Foot",
+      "file": "Rear_right_Foot.stl",
+      "cad_volume_cm3": 5.501060258276729,
+      "dimensions_mm": [
+        24.178,
+        22.457,
+        20.0
+      ],
+      "components": 1,
+      "status": "Error.NoError",
+      "dropped_zero_area_facets": 0
+    },
+    {
+      "name": "Rear_left_Foot",
+      "file": "Rear_left_Foot.stl",
+      "cad_volume_cm3": 5.501060258276729,
+      "dimensions_mm": [
+        24.178,
+        22.457,
+        20.0
+      ],
+      "components": 1,
+      "status": "Error.NoError",
+      "dropped_zero_area_facets": 0
+    }
+  ],
+  "printed_piece_count": 37,
+  "optional_covers": [
+    {
+      "name": "Vented_hood_rear",
+      "file": "Vented_hood_rear.stl",
+      "cad_volume_cm3": 21.78024933085242,
+      "dimensions_mm": [
+        177.107,
+        115.0,
+        31.0
+      ]
+    },
+    {
+      "name": "Vented_hood_front",
+      "file": "Vented_hood_front.stl",
+      "cad_volume_cm3": 18.67640019192673,
+      "dimensions_mm": [
+        166.671,
+        115.0,
+        31.0
+      ]
+    }
+  ],
+  "configuration": "Open service frame with roll-servo shields; optional top covers omitted.",
+  "interfaces": "Same stock-horn 15mm pair, M1.4 fasteners, case mounts and rail coordinates as RevF.",
+  "limitations": [
+    "Slicer material totals are separate from CAD volume.",
+    "Hardware dimensions remain partly unmeasured; physical fit governs.",
+    "No structural strength, motor endurance or maximum-speed certification.",
+    "Full folding, cabling and balanced dynamic trotting remain to be tested."
+  ]
+}

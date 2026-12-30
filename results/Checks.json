@@ -1,0 +1,2592 @@
+{
+  "revision": "DM996 Speed RevG",
+  "threshold_mm3": 0.05,
+  "Dreamer_clearance_box_mm": [
+    220.0,
+    140.0,
+    130.0
+  ],
+  "checks": {
+    "stl_round_trips": [
+      {
+        "file": "Print_parts/Chassis_rear.stl",
+        "triangle_count": 3832,
+        "status": "Error.NoError",
+        "components": 1,
+        "volume_cm3": 60.40238648324559,
+        "dimensions_mm": [
+          179.36033630371094,
+          128.0,
+          47.0
+        ],
+        "minimum_z_mm": 0.0,
+        "closed_single_manifold": true,
+        "fits_clearance_box": true,
+        "on_bed": true
+      },
+      {
+        "file": "Print_parts/Chassis_front.stl",
+        "triangle_count": 4384,
+        "status": "Error.NoError",
+        "components": 1,
+        "volume_cm3": 87.1886234203731,
+        "dimensions_mm": [
+          180.0,
+          128.0,
+          46.16666793823242
+        ],
+        "minimum_z_mm": 0.0,
+        "closed_single_manifold": true,
+        "fits_clearance_box": true,
+        "on_bed": true
+      },
+      {
+        "file": "Print_parts/Chassis_splice_left.stl",
+        "triangle_count": 654,
+        "status": "Error.NoError",
+        "components": 1,
+        "volume_cm3": 6.539408410410152,
+        "dimensions_mm": [
+          52.0,
+          21.799999237060547,
+          6.199999809265137
+        ],
+        "minimum_z_mm": 0.0,
+        "closed_single_manifold": true,
+        "fits_clearance_box": true,
+        "on_bed": true
+      },
+      {
+        "file": "Print_parts/Chassis_splice_right.stl",
+        "triangle_count": 654,
+        "status": "Error.NoError",
+        "components": 1,
+        "volume_cm3": 6.539408410410152,
+        "dimensions_mm": [
+          52.0,
+          21.799999237060547,
+          6.199999809265137
+        ],
+        "minimum_z_mm": 0.0,
+        "closed_single_manifold": true,
+        "fits_clearance_box": true,
+        "on_bed": true
+      },
+      {
+        "file": "Print_parts/Right_front_side_cover.stl",
+        "triangle_count": 944,
+        "status": "Error.NoError",
+        "components": 1,
+        "volume_cm3": 6.363230743332799,
+        "dimensions_mm": [
+          59.0,
+          70.63052368164062,
+          34.5
+        ],
+        "minimum_z_mm": 0.0,
+        "closed_single_manifold": true,
+        "fits_clearance_box": true,
+        "on_bed": true
+      },
+      {
+        "file": "Print_parts/Left_front_side_cover.stl",
+        "triangle_count": 944,
+        "status": "Error.NoError",
+        "components": 1,
+        "volume_cm3": 6.3632327502962935,
+        "dimensions_mm": [
+          59.0,
+          70.63052368164062,
+          34.5
+        ],
+        "minimum_z_mm": 0.0,
+        "closed_single_manifold": true,
+        "fits_clearance_box": true,
+        "on_bed": true
+      },
+      {
+        "file": "Print_parts/Right_rear_side_cover.stl",
+        "triangle_count": 944,
+        "status": "Error.NoError",
+        "components": 1,
+        "volume_cm3": 6.363224607629018,
+        "dimensions_mm": [
+          59.0,
+          70.63052368164062,
+          34.5
+        ],
+        "minimum_z_mm": 0.0,
+        "closed_single_manifold": true,
+        "fits_clearance_box": true,
+        "on_bed": true
+      },
+      {
+        "file": "Print_parts/Left_rear_side_cover.stl",
+        "triangle_count": 944,
+        "status": "Error.NoError",
+        "components": 1,
+        "volume_cm3": 6.363226614378425,
+        "dimensions_mm": [
+          59.0,
+          70.63052368164062,
+          34.5
+        ],
+        "minimum_z_mm": 0.0,
+        "closed_single_manifold": true,
+        "fits_clearance_box": true,
+        "on_bed": true
+      },
+      {
+        "file": "Print_parts/Battery_sled.stl",
+        "triangle_count": 1346,
+        "status": "Error.NoError",
+        "components": 1,
+        "volume_cm3": 10.766791940626913,
+        "dimensions_mm": [
+          138.6999969482422,
+          67.0,
+          7.5
+        ],
+        "minimum_z_mm": 0.0,
+        "closed_single_manifold": true,
+        "fits_clearance_box": true,
+        "on_bed": true
+      },
+      {
+        "file": "Print_parts/Pi_case_sled.stl",
+        "triangle_count": 788,
+        "status": "Error.NoError",
+        "components": 1,
+        "volume_cm3": 13.225250675808075,
+        "dimensions_mm": [
+          130.0,
+          88.0,
+          6.800000190734863
+        ],
+        "minimum_z_mm": 0.0,
+        "closed_single_manifold": true,
+        "fits_clearance_box": true,
+        "on_bed": true
+      },
+      {
+        "file": "Print_parts/Rear_power_shelf_lower.stl",
+        "triangle_count": 754,
+        "status": "Error.NoError",
+        "components": 1,
+        "volume_cm3": 3.080668594238572,
+        "dimensions_mm": [
+          38.0,
+          68.0,
+          2.5999999046325684
+        ],
+        "minimum_z_mm": 0.0,
+        "closed_single_manifold": true,
+        "fits_clearance_box": true,
+        "on_bed": true
+      },
+      {
+        "file": "Print_parts/Rear_power_shelf_upper.stl",
+        "triangle_count": 754,
+        "status": "Error.NoError",
+        "components": 1,
+        "volume_cm3": 3.080668594238572,
+        "dimensions_mm": [
+          38.0,
+          68.0,
+          2.5999999046325684
+        ],
+        "minimum_z_mm": 0.0,
+        "closed_single_manifold": true,
+        "fits_clearance_box": true,
+        "on_bed": true
+      },
+      {
+        "file": "Print_parts/Rear_logic_supply_shelf.stl",
+        "triangle_count": 754,
+        "status": "Error.NoError",
+        "components": 1,
+        "volume_cm3": 3.080668594238572,
+        "dimensions_mm": [
+          38.0,
+          68.0,
+          2.5999999046325684
+        ],
+        "minimum_z_mm": 0.0,
+        "closed_single_manifold": true,
+        "fits_clearance_box": true,
+        "on_bed": true
+      },
+      {
+        "file": "Print_parts/WAGO_5V_shelf.stl",
+        "triangle_count": 1098,
+        "status": "Error.NoError",
+        "components": 1,
+        "volume_cm3": 6.300209948085464,
+        "dimensions_mm": [
+          38.0,
+          68.0,
+          12.199999809265137
+        ],
+        "minimum_z_mm": 0.0,
+        "closed_single_manifold": true,
+        "fits_clearance_box": true,
+        "on_bed": true
+      },
+      {
+        "file": "Print_parts/Front_control_shelf_lower.stl",
+        "triangle_count": 936,
+        "status": "Error.NoError",
+        "components": 1,
+        "volume_cm3": 3.643140870823465,
+        "dimensions_mm": [
+          42.0,
+          72.0,
+          2.799999952316284
+        ],
+        "minimum_z_mm": 0.0,
+        "closed_single_manifold": true,
+        "fits_clearance_box": true,
+        "on_bed": true
+      },
+      {
+        "file": "Print_parts/Front_control_shelf_upper.stl",
+        "triangle_count": 936,
+        "status": "Error.NoError",
+        "components": 1,
+        "volume_cm3": 3.643140870823465,
+        "dimensions_mm": [
+          42.0,
+          72.0,
+          2.799999952316284
+        ],
+        "minimum_z_mm": 0.0,
+        "closed_single_manifold": true,
+        "fits_clearance_box": true,
+        "on_bed": true
+      },
+      {
+        "file": "Print_parts/Camera_carrier.stl",
+        "triangle_count": 400,
+        "status": "Error.NoError",
+        "components": 1,
+        "volume_cm3": 12.93859692467982,
+        "dimensions_mm": [
+          28.5,
+          54.0,
+          29.0
+        ],
+        "minimum_z_mm": 0.0,
+        "closed_single_manifold": true,
+        "fits_clearance_box": true,
+        "on_bed": true
+      },
+      {
+        "file": "Print_parts/Front_right_Roll_saddle.stl",
+        "triangle_count": 1976,
+        "status": "Error.NoError",
+        "components": 1,
+        "volume_cm3": 7.604549744428022,
+        "dimensions_mm": [
+          57.54999923706055,
+          29.475000381469727,
+          55.400001525878906
+        ],
+        "minimum_z_mm": 0.0,
+        "closed_single_manifold": true,
+        "fits_clearance_box": true,
+        "on_bed": true
+      },
+      {
+        "file": "Print_parts/Front_left_Roll_saddle.stl",
+        "triangle_count": 1976,
+        "status": "Error.NoError",
+        "components": 1,
+        "volume_cm3": 7.604549744428022,
+        "dimensions_mm": [
+          57.54999923706055,
+          29.475000381469727,
+          55.400001525878906
+        ],
+        "minimum_z_mm": 0.0,
+        "closed_single_manifold": true,
+        "fits_clearance_box": true,
+        "on_bed": true
+      },
+      {
+        "file": "Print_parts/Rear_right_Roll_saddle.stl",
+        "triangle_count": 1976,
+        "status": "Error.NoError",
+        "components": 1,
+        "volume_cm3": 7.604549744428022,
+        "dimensions_mm": [
+          57.54999923706055,
+          29.475000381469727,
+          55.400001525878906
+        ],
+        "minimum_z_mm": 0.0,
+        "closed_single_manifold": true,
+        "fits_clearance_box": true,
+        "on_bed": true
+      },
+      {
+        "file": "Print_parts/Rear_left_Roll_saddle.stl",
+        "triangle_count": 1976,
+        "status": "Error.NoError",
+        "components": 1,
+        "volume_cm3": 7.604549744428022,
+        "dimensions_mm": [
+          57.54999923706055,
+          29.475000381469727,
+          55.400001525878906
+        ],
+        "minimum_z_mm": 0.0,
+        "closed_single_manifold": true,
+        "fits_clearance_box": true,
+        "on_bed": true
+      },
+      {
+        "file": "Print_parts/Front_right_Roll_carrier.stl",
+        "triangle_count": 2730,
+        "status": "Error.NoError",
+        "components": 1,
+        "volume_cm3": 6.54019278140065,
+        "dimensions_mm": [
+          77.23705291748047,
+          20.799999237060547,
+          47.941654205322266
+        ],
+        "minimum_z_mm": 0.0,
+        "closed_single_manifold": true,
+        "fits_clearance_box": true,
+        "on_bed": true
+      },
+      {
+        "file": "Print_parts/Front_left_Roll_carrier.stl",
+        "triangle_count": 2730,
+        "status": "Error.NoError",
+        "components": 1,
+        "volume_cm3": 6.540191745341865,
+        "dimensions_mm": [
+          77.23705291748047,
+          20.799999237060547,
+          47.941654205322266
+        ],
+        "minimum_z_mm": 0.0,
+        "closed_single_manifold": true,
+        "fits_clearance_box": true,
+        "on_bed": true
+      },
+      {
+        "file": "Print_parts/Rear_right_Roll_carrier.stl",
+        "triangle_count": 2730,
+        "status": "Error.NoError",
+        "components": 1,
+        "volume_cm3": 6.540191745341865,
+        "dimensions_mm": [
+          77.23705291748047,
+          20.799999237060547,
+          47.941654205322266
+        ],
+        "minimum_z_mm": 0.0,
+        "closed_single_manifold": true,
+        "fits_clearance_box": true,
+        "on_bed": true
+      },
+      {
+        "file": "Print_parts/Rear_left_Roll_carrier.stl",
+        "triangle_count": 2730,
+        "status": "Error.NoError",
+        "components": 1,
+        "volume_cm3": 6.54019278140065,
+        "dimensions_mm": [
+          77.23705291748047,
+          20.799999237060547,
+          47.941654205322266
+        ],
+        "minimum_z_mm": 0.0,
+        "closed_single_manifold": true,
+        "fits_clearance_box": true,
+        "on_bed": true
+      },
+      {
+        "file": "Print_parts/Front_right_Upper_leg.stl",
+        "triangle_count": 3114,
+        "status": "Error.NoError",
+        "components": 1,
+        "volume_cm3": 27.60271973032934,
+        "dimensions_mm": [
+          78.51371002197266,
+          121.49067687988281,
+          40.52000045776367
+        ],
+        "minimum_z_mm": 0.0,
+        "closed_single_manifold": true,
+        "fits_clearance_box": true,
+        "on_bed": true
+      },
+      {
+        "file": "Print_parts/Front_left_Upper_leg.stl",
+        "triangle_count": 3114,
+        "status": "Error.NoError",
+        "components": 1,
+        "volume_cm3": 27.602778098425613,
+        "dimensions_mm": [
+          78.51371002197266,
+          121.49067687988281,
+          40.52000045776367
+        ],
+        "minimum_z_mm": 0.0,
+        "closed_single_manifold": true,
+        "fits_clearance_box": true,
+        "on_bed": true
+      },
+      {
+        "file": "Print_parts/Rear_right_Upper_leg.stl",
+        "triangle_count": 3114,
+        "status": "Error.NoError",
+        "components": 1,
+        "volume_cm3": 27.602778098425613,
+        "dimensions_mm": [
+          78.51371002197266,
+          121.49067687988281,
+          40.52000045776367
+        ],
+        "minimum_z_mm": 0.0,
+        "closed_single_manifold": true,
+        "fits_clearance_box": true,
+        "on_bed": true
+      },
+      {
+        "file": "Print_parts/Rear_left_Upper_leg.stl",
+        "triangle_count": 3114,
+        "status": "Error.NoError",
+        "components": 1,
+        "volume_cm3": 27.60271973032934,
+        "dimensions_mm": [
+          78.51371002197266,
+          121.49067687988281,
+          40.52000045776367
+        ],
+        "minimum_z_mm": 0.0,
+        "closed_single_manifold": true,
+        "fits_clearance_box": true,
+        "on_bed": true
+      },
+      {
+        "file": "Print_parts/Front_right_Lower_leg.stl",
+        "triangle_count": 3076,
+        "status": "Error.NoError",
+        "components": 1,
+        "volume_cm3": 25.813078182005437,
+        "dimensions_mm": [
+          135.3197021484375,
+          76.4539794921875,
+          21.80000114440918
+        ],
+        "minimum_z_mm": 0.0,
+        "closed_single_manifold": true,
+        "fits_clearance_box": true,
+        "on_bed": true
+      },
+      {
+        "file": "Print_parts/Front_left_Lower_leg.stl",
+        "triangle_count": 3076,
+        "status": "Error.NoError",
+        "components": 1,
+        "volume_cm3": 25.81309630315019,
+        "dimensions_mm": [
+          135.3197021484375,
+          76.4539794921875,
+          21.80000114440918
+        ],
+        "minimum_z_mm": 0.0,
+        "closed_single_manifold": true,
+        "fits_clearance_box": true,
+        "on_bed": true
+      },
+      {
+        "file": "Print_parts/Rear_right_Lower_leg.stl",
+        "triangle_count": 3076,
+        "status": "Error.NoError",
+        "components": 1,
+        "volume_cm3": 25.81309630315019,
+        "dimensions_mm": [
+          135.3197021484375,
+          76.4539794921875,
+          21.80000114440918
+        ],
+        "minimum_z_mm": 0.0,
+        "closed_single_manifold": true,
+        "fits_clearance_box": true,
+        "on_bed": true
+      },
+      {
+        "file": "Print_parts/Rear_left_Lower_leg.stl",
+        "triangle_count": 3076,
+        "status": "Error.NoError",
+        "components": 1,
+        "volume_cm3": 25.813078182005437,
+        "dimensions_mm": [
+          135.3197021484375,
+          76.4539794921875,
+          21.80000114440918
+        ],
+        "minimum_z_mm": 0.0,
+        "closed_single_manifold": true,
+        "fits_clearance_box": true,
+        "on_bed": true
+      },
+      {
+        "file": "Print_parts/Front_right_Foot.stl",
+        "triangle_count": 870,
+        "status": "Error.NoError",
+        "components": 1,
+        "volume_cm3": 5.500807833531096,
+        "dimensions_mm": [
+          24.177560806274414,
+          22.45708656311035,
+          20.0
+        ],
+        "minimum_z_mm": 0.0,
+        "closed_single_manifold": true,
+        "fits_clearance_box": true,
+        "on_bed": true
+      },
+      {
+        "file": "Print_parts/Front_left_Foot.stl",
+        "triangle_count": 870,
+        "status": "Error.NoError",
+        "components": 1,
+        "volume_cm3": 5.500829089103218,
+        "dimensions_mm": [
+          24.177560806274414,
+          22.45708656311035,
+          20.0
+        ],
+        "minimum_z_mm": 0.0,
+        "closed_single_manifold": true,
+        "fits_clearance_box": true,
+        "on_bed": true
+      },
+      {
+        "file": "Print_parts/Rear_right_Foot.stl",
+        "triangle_count": 870,
+        "status": "Error.NoError",
+        "components": 1,
+        "volume_cm3": 5.500829089103218,
+        "dimensions_mm": [
+          24.177560806274414,
+          22.45708656311035,
+          20.0
+        ],
+        "minimum_z_mm": 0.0,
+        "closed_single_manifold": true,
+        "fits_clearance_box": true,
+        "on_bed": true
+      },
+      {
+        "file": "Print_parts/Rear_left_Foot.stl",
+        "triangle_count": 870,
+        "status": "Error.NoError",
+        "components": 1,
+        "volume_cm3": 5.500807833531096,
+        "dimensions_mm": [
+          24.177560806274414,
+          22.45708656311035,
+          20.0
+        ],
+        "minimum_z_mm": 0.0,
+        "closed_single_manifold": true,
+        "fits_clearance_box": true,
+        "on_bed": true
+      },
+      {
+        "file": "Optional_covers/Vented_hood_rear.stl",
+        "triangle_count": 1650,
+        "status": "Error.NoError",
+        "components": 1,
+        "volume_cm3": 21.77911579331546,
+        "dimensions_mm": [
+          177.10714721679688,
+          115.0,
+          31.0
+        ],
+        "minimum_z_mm": 0.0,
+        "closed_single_manifold": true,
+        "fits_clearance_box": true,
+        "on_bed": true
+      },
+      {
+        "file": "Optional_covers/Vented_hood_front.stl",
+        "triangle_count": 1624,
+        "status": "Error.NoError",
+        "components": 1,
+        "volume_cm3": 18.67479048688857,
+        "dimensions_mm": [
+          166.6714324951172,
+          115.0,
+          31.0
+        ],
+        "minimum_z_mm": 0.0,
+        "closed_single_manifold": true,
+        "fits_clearance_box": true,
+        "on_bed": true
+      }
+    ],
+    "cached_IK_frame_agreement_mm": {
+      "hip": 0.0,
+      "roll": 0.0,
+      "knee": 2.3709592140568986e-10,
+      "offset": 0.0
+    },
+    "motion": {
+      "pose_count": 31,
+      "corners_checked_per_pose": 4,
+      "rows": [
+        {
+          "kind": "neutral",
+          "pose": {
+            "thigh": 118.0,
+            "shin": 74.0,
+            "roll": 6.0
+          },
+          "overlap_mm3": {
+            "upper_lower": 0.0,
+            "upper_kneeCase": 0.0,
+            "upper_hipCase": 0.0,
+            "carrier_upper": 0.0,
+            "carrier_hipCase": 0.0,
+            "hipCase_rollCase": 0.0,
+            "Front_right_body_hipCase": 0.0,
+            "Front_right_body_kneeCase": 0.0,
+            "Front_right_body_upper": 0.0,
+            "Front_right_body_lower": 0.0,
+            "Front_right_body_carrier": 0.0,
+            "Front_right_body_foot": 0.0,
+            "Front_right_body_rollCase": 0.0,
+            "Front_left_body_hipCase": 0.0,
+            "Front_left_body_kneeCase": 0.0,
+            "Front_left_body_upper": 0.0,
+            "Front_left_body_lower": 0.0,
+            "Front_left_body_carrier": 0.0,
+            "Front_left_body_foot": 0.0,
+            "Front_left_body_rollCase": 0.0,
+            "Rear_right_body_hipCase": 0.0,
+            "Rear_right_body_kneeCase": 0.0,
+            "Rear_right_body_upper": 0.0,
+            "Rear_right_body_lower": 0.0,
+            "Rear_right_body_carrier": 0.0,
+            "Rear_right_body_foot": 0.0,
+            "Rear_right_body_rollCase": 0.0,
+            "Rear_left_body_hipCase": 0.0,
+            "Rear_left_body_kneeCase": 0.0,
+            "Rear_left_body_upper": 0.0,
+            "Rear_left_body_lower": 0.0,
+            "Rear_left_body_carrier": 0.0,
+            "Rear_left_body_foot": 0.0,
+            "Rear_left_body_rollCase": 0.0
+          },
+          "hip_case_fixed_body_gap_mm": 2.1143986994919786,
+          "failures": {}
+        },
+        {
+          "kind": "ankle_workspace",
+          "relative_x_mm": -45,
+          "height_change_mm": -5,
+          "pose": {
+            "thigh": 127.32894122407163,
+            "shin": 89.13008882948995,
+            "roll": 4
+          },
+          "overlap_mm3": {
+            "upper_lower": 0.0,
+            "upper_kneeCase": 0.0,
+            "upper_hipCase": 0.0,
+            "carrier_upper": 0.0,
+            "carrier_hipCase": 0.0,
+            "hipCase_rollCase": 0.0,
+            "Front_right_body_hipCase": 0.0,
+            "Front_right_body_kneeCase": 0.0,
+            "Front_right_body_upper": 0.0,
+            "Front_right_body_lower": 0.0,
+            "Front_right_body_carrier": 0.0,
+            "Front_right_body_foot": 0.0,
+            "Front_right_body_rollCase": 0.0,
+            "Front_left_body_hipCase": 0.0,
+            "Front_left_body_kneeCase": 0.0,
+            "Front_left_body_upper": 0.0,
+            "Front_left_body_lower": 0.0,
+            "Front_left_body_carrier": 0.0,
+            "Front_left_body_foot": 0.0,
+            "Front_left_body_rollCase": 0.0,
+            "Rear_right_body_hipCase": 0.0,
+            "Rear_right_body_kneeCase": 0.0,
+            "Rear_right_body_upper": 0.0,
+            "Rear_right_body_lower": 0.0,
+            "Rear_right_body_carrier": 0.0,
+            "Rear_right_body_foot": 0.0,
+            "Rear_right_body_rollCase": 0.0,
+            "Rear_left_body_hipCase": 0.0,
+            "Rear_left_body_kneeCase": 0.0,
+            "Rear_left_body_upper": 0.0,
+            "Rear_left_body_lower": 0.0,
+            "Rear_left_body_carrier": 0.0,
+            "Rear_left_body_foot": 0.0,
+            "Rear_left_body_rollCase": 0.0
+          },
+          "hip_case_fixed_body_gap_mm": 2.153460816545296,
+          "failures": {}
+        },
+        {
+          "kind": "ankle_workspace",
+          "relative_x_mm": -45,
+          "height_change_mm": -5,
+          "pose": {
+            "thigh": 127.32894122407163,
+            "shin": 89.13008882948995,
+            "roll": 6
+          },
+          "overlap_mm3": {
+            "upper_lower": 0.0,
+            "upper_kneeCase": 0.0,
+            "upper_hipCase": 0.0,
+            "carrier_upper": 0.0,
+            "carrier_hipCase": 0.0,
+            "hipCase_rollCase": 0.0,
+            "Front_right_body_hipCase": 0.0,
+            "Front_right_body_kneeCase": 0.0,
+            "Front_right_body_upper": 0.0,
+            "Front_right_body_lower": 0.0,
+            "Front_right_body_carrier": 0.0,
+            "Front_right_body_foot": 0.0,
+            "Front_right_body_rollCase": 0.0,
+            "Front_left_body_hipCase": 0.0,
+            "Front_left_body_kneeCase": 0.0,
+            "Front_left_body_upper": 0.0,
+            "Front_left_body_lower": 0.0,
+            "Front_left_body_carrier": 0.0,
+            "Front_left_body_foot": 0.0,
+            "Front_left_body_rollCase": 0.0,
+            "Rear_right_body_hipCase": 0.0,
+            "Rear_right_body_kneeCase": 0.0,
+            "Rear_right_body_upper": 0.0,
+            "Rear_right_body_lower": 0.0,
+            "Rear_right_body_carrier": 0.0,
+            "Rear_right_body_foot": 0.0,
+            "Rear_right_body_rollCase": 0.0,
+            "Rear_left_body_hipCase": 0.0,
+            "Rear_left_body_kneeCase": 0.0,
+            "Rear_left_body_upper": 0.0,
+            "Rear_left_body_lower": 0.0,
+            "Rear_left_body_carrier": 0.0,
+            "Rear_left_body_foot": 0.0,
+            "Rear_left_body_rollCase": 0.0
+          },
+          "hip_case_fixed_body_gap_mm": 2.1143986994919786,
+          "failures": {}
+        },
+        {
+          "kind": "ankle_workspace",
+          "relative_x_mm": -45,
+          "height_change_mm": -5,
+          "pose": {
+            "thigh": 127.32894122407163,
+            "shin": 89.13008882948995,
+            "roll": 8
+          },
+          "overlap_mm3": {
+            "upper_lower": 0.0,
+            "upper_kneeCase": 0.0,
+            "upper_hipCase": 0.0,
+            "carrier_upper": 0.0,
+            "carrier_hipCase": 0.0,
+            "hipCase_rollCase": 0.0,
+            "Front_right_body_hipCase": 0.0,
+            "Front_right_body_kneeCase": 0.0,
+            "Front_right_body_upper": 0.0,
+            "Front_right_body_lower": 0.0,
+            "Front_right_body_carrier": 0.0,
+            "Front_right_body_foot": 0.0,
+            "Front_right_body_rollCase": 0.0,
+            "Front_left_body_hipCase": 0.0,
+            "Front_left_body_kneeCase": 0.0,
+            "Front_left_body_upper": 0.0,
+            "Front_left_body_lower": 0.0,
+            "Front_left_body_carrier": 0.0,
+            "Front_left_body_foot": 0.0,
+            "Front_left_body_rollCase": 0.0,
+            "Rear_right_body_hipCase": 0.0,
+            "Rear_right_body_kneeCase": 0.0,
+            "Rear_right_body_upper": 0.0,
+            "Rear_right_body_lower": 0.0,
+            "Rear_right_body_carrier": 0.0,
+            "Rear_right_body_foot": 0.0,
+            "Rear_right_body_rollCase": 0.0,
+            "Rear_left_body_hipCase": 0.0,
+            "Rear_left_body_kneeCase": 0.0,
+            "Rear_left_body_upper": 0.0,
+            "Rear_left_body_lower": 0.0,
+            "Rear_left_body_carrier": 0.0,
+            "Rear_left_body_foot": 0.0,
+            "Rear_left_body_rollCase": 0.0
+          },
+          "hip_case_fixed_body_gap_mm": 2.160314915326638,
+          "failures": {}
+        },
+        {
+          "kind": "ankle_workspace",
+          "relative_x_mm": -45,
+          "height_change_mm": 0,
+          "pose": {
+            "thigh": 122.58691708656025,
+            "shin": 92.74854855282517,
+            "roll": 4
+          },
+          "overlap_mm3": {
+            "upper_lower": 0.0,
+            "upper_kneeCase": 0.0,
+            "upper_hipCase": 0.0,
+            "carrier_upper": 0.0,
+            "carrier_hipCase": 0.0,
+            "hipCase_rollCase": 0.0,
+            "Front_right_body_hipCase": 0.0,
+            "Front_right_body_kneeCase": 0.0,
+            "Front_right_body_upper": 0.0,
+            "Front_right_body_lower": 0.0,
+            "Front_right_body_carrier": 0.0,
+            "Front_right_body_foot": 0.0,
+            "Front_right_body_rollCase": 0.0,
+            "Front_left_body_hipCase": 0.0,
+            "Front_left_body_kneeCase": 0.0,
+            "Front_left_body_upper": 0.0,
+            "Front_left_body_lower": 0.0,
+            "Front_left_body_carrier": 0.0,
+            "Front_left_body_foot": 0.0,
+            "Front_left_body_rollCase": 0.0,
+            "Rear_right_body_hipCase": 0.0,
+            "Rear_right_body_kneeCase": 0.0,
+            "Rear_right_body_upper": 0.0,
+            "Rear_right_body_lower": 0.0,
+            "Rear_right_body_carrier": 0.0,
+            "Rear_right_body_foot": 0.0,
+            "Rear_right_body_rollCase": 0.0,
+            "Rear_left_body_hipCase": 0.0,
+            "Rear_left_body_kneeCase": 0.0,
+            "Rear_left_body_upper": 0.0,
+            "Rear_left_body_lower": 0.0,
+            "Rear_left_body_carrier": 0.0,
+            "Rear_left_body_foot": 0.0,
+            "Rear_left_body_rollCase": 0.0
+          },
+          "hip_case_fixed_body_gap_mm": 2.153460816545296,
+          "failures": {}
+        },
+        {
+          "kind": "ankle_workspace",
+          "relative_x_mm": -45,
+          "height_change_mm": 0,
+          "pose": {
+            "thigh": 122.58691708656025,
+            "shin": 92.74854855282517,
+            "roll": 6
+          },
+          "overlap_mm3": {
+            "upper_lower": 0.0,
+            "upper_kneeCase": 0.0,
+            "upper_hipCase": 0.0,
+            "carrier_upper": 0.0,
+            "carrier_hipCase": 0.0,
+            "hipCase_rollCase": 0.0,
+            "Front_right_body_hipCase": 0.0,
+            "Front_right_body_kneeCase": 0.0,
+            "Front_right_body_upper": 0.0,
+            "Front_right_body_lower": 0.0,
+            "Front_right_body_carrier": 0.0,
+            "Front_right_body_foot": 0.0,
+            "Front_right_body_rollCase": 0.0,
+            "Front_left_body_hipCase": 0.0,
+            "Front_left_body_kneeCase": 0.0,
+            "Front_left_body_upper": 0.0,
+            "Front_left_body_lower": 0.0,
+            "Front_left_body_carrier": 0.0,
+            "Front_left_body_foot": 0.0,
+            "Front_left_body_rollCase": 0.0,
+            "Rear_right_body_hipCase": 0.0,
+            "Rear_right_body_kneeCase": 0.0,
+            "Rear_right_body_upper": 0.0,
+            "Rear_right_body_lower": 0.0,
+            "Rear_right_body_carrier": 0.0,
+            "Rear_right_body_foot": 0.0,
+            "Rear_right_body_rollCase": 0.0,
+            "Rear_left_body_hipCase": 0.0,
+            "Rear_left_body_kneeCase": 0.0,
+            "Rear_left_body_upper": 0.0,
+            "Rear_left_body_lower": 0.0,
+            "Rear_left_body_carrier": 0.0,
+            "Rear_left_body_foot": 0.0,
+            "Rear_left_body_rollCase": 0.0
+          },
+          "hip_case_fixed_body_gap_mm": 2.1143986994919786,
+          "failures": {}
+        },
+        {
+          "kind": "ankle_workspace",
+          "relative_x_mm": -45,
+          "height_change_mm": 0,
+          "pose": {
+            "thigh": 122.58691708656025,
+            "shin": 92.74854855282517,
+            "roll": 8
+          },
+          "overlap_mm3": {
+            "upper_lower": 0.0,
+            "upper_kneeCase": 0.0,
+            "upper_hipCase": 0.0,
+            "carrier_upper": 0.0,
+            "carrier_hipCase": 0.0,
+            "hipCase_rollCase": 0.0,
+            "Front_right_body_hipCase": 0.0,
+            "Front_right_body_kneeCase": 0.0,
+            "Front_right_body_upper": 0.0,
+            "Front_right_body_lower": 0.0,
+            "Front_right_body_carrier": 0.0,
+            "Front_right_body_foot": 0.0,
+            "Front_right_body_rollCase": 0.0,
+            "Front_left_body_hipCase": 0.0,
+            "Front_left_body_kneeCase": 0.0,
+            "Front_left_body_upper": 0.0,
+            "Front_left_body_lower": 0.0,
+            "Front_left_body_carrier": 0.0,
+            "Front_left_body_foot": 0.0,
+            "Front_left_body_rollCase": 0.0,
+            "Rear_right_body_hipCase": 0.0,
+            "Rear_right_body_kneeCase": 0.0,
+            "Rear_right_body_upper": 0.0,
+            "Rear_right_body_lower": 0.0,
+            "Rear_right_body_carrier": 0.0,
+            "Rear_right_body_foot": 0.0,
+            "Rear_right_body_rollCase": 0.0,
+            "Rear_left_body_hipCase": 0.0,
+            "Rear_left_body_kneeCase": 0.0,
+            "Rear_left_body_upper": 0.0,
+            "Rear_left_body_lower": 0.0,
+            "Rear_left_body_carrier": 0.0,
+            "Rear_left_body_foot": 0.0,
+            "Rear_left_body_rollCase": 0.0
+          },
+          "hip_case_fixed_body_gap_mm": 2.160314915326638,
+          "failures": {}
+        },
+        {
+          "kind": "ankle_workspace",
+          "relative_x_mm": -45,
+          "height_change_mm": 5,
+          "pose": {
+            "thigh": 116.07168388408104,
+            "shin": 98.05957062201117,
+            "roll": 4
+          },
+          "overlap_mm3": {
+            "upper_lower": 0.0,
+            "upper_kneeCase": 0.0,
+            "upper_hipCase": 0.0,
+            "carrier_upper": 0.0,
+            "carrier_hipCase": 0.0,
+            "hipCase_rollCase": 0.0,
+            "Front_right_body_hipCase": 0.0,
+            "Front_right_body_kneeCase": 0.0,
+            "Front_right_body_upper": 0.0,
+            "Front_right_body_lower": 0.0,
+            "Front_right_body_carrier": 0.0,
+            "Front_right_body_foot": 0.0,
+            "Front_right_body_rollCase": 0.0,
+            "Front_left_body_hipCase": 0.0,
+            "Front_left_body_kneeCase": 0.0,
+            "Front_left_body_upper": 0.0,
+            "Front_left_body_lower": 0.0,
+            "Front_left_body_carrier": 0.0,
+            "Front_left_body_foot": 0.0,
+            "Front_left_body_rollCase": 0.0,
+            "Rear_right_body_hipCase": 0.0,
+            "Rear_right_body_kneeCase": 0.0,
+            "Rear_right_body_upper": 0.0,
+            "Rear_right_body_lower": 0.0,
+            "Rear_right_body_carrier": 0.0,
+            "Rear_right_body_foot": 0.0,
+            "Rear_right_body_rollCase": 0.0,
+            "Rear_left_body_hipCase": 0.0,
+            "Rear_left_body_kneeCase": 0.0,
+            "Rear_left_body_upper": 0.0,
+            "Rear_left_body_lower": 0.0,
+            "Rear_left_body_carrier": 0.0,
+            "Rear_left_body_foot": 0.0,
+            "Rear_left_body_rollCase": 0.0
+          },
+          "hip_case_fixed_body_gap_mm": 2.153460816545296,
+          "failures": {}
+        },
+        {
+          "kind": "ankle_workspace",
+          "relative_x_mm": -45,
+          "height_change_mm": 5,
+          "pose": {
+            "thigh": 116.07168388408104,
+            "shin": 98.05957062201117,
+            "roll": 6
+          },
+          "overlap_mm3": {
+            "upper_lower": 0.0,
+            "upper_kneeCase": 0.0,
+            "upper_hipCase": 0.0,
+            "carrier_upper": 0.0,
+            "carrier_hipCase": 0.0,
+            "hipCase_rollCase": 0.0,
+            "Front_right_body_hipCase": 0.0,
+            "Front_right_body_kneeCase": 0.0,
+            "Front_right_body_upper": 0.0,
+            "Front_right_body_lower": 0.0,
+            "Front_right_body_carrier": 0.0,
+            "Front_right_body_foot": 0.0,
+            "Front_right_body_rollCase": 0.0,
+            "Front_left_body_hipCase": 0.0,
+            "Front_left_body_kneeCase": 0.0,
+            "Front_left_body_upper": 0.0,
+            "Front_left_body_lower": 0.0,
+            "Front_left_body_carrier": 0.0,
+            "Front_left_body_foot": 0.0,
+            "Front_left_body_rollCase": 0.0,
+            "Rear_right_body_hipCase": 0.0,
+            "Rear_right_body_kneeCase": 0.0,
+            "Rear_right_body_upper": 0.0,
+            "Rear_right_body_lower": 0.0,
+            "Rear_right_body_carrier": 0.0,
+            "Rear_right_body_foot": 0.0,
+            "Rear_right_body_rollCase": 0.0,
+            "Rear_left_body_hipCase": 0.0,
+            "Rear_left_body_kneeCase": 0.0,
+            "Rear_left_body_upper": 0.0,
+            "Rear_left_body_lower": 0.0,
+            "Rear_left_body_carrier": 0.0,
+            "Rear_left_body_foot": 0.0,
+            "Rear_left_body_rollCase": 0.0
+          },
+          "hip_case_fixed_body_gap_mm": 2.1143986994919786,
+          "failures": {}
+        },
+        {
+          "kind": "ankle_workspace",
+          "relative_x_mm": -45,
+          "height_change_mm": 5,
+          "pose": {
+            "thigh": 116.07168388408104,
+            "shin": 98.05957062201117,
+            "roll": 8
+          },
+          "overlap_mm3": {
+            "upper_lower": 0.0,
+            "upper_kneeCase": 0.0,
+            "upper_hipCase": 0.0,
+            "carrier_upper": 0.0,
+            "carrier_hipCase": 0.0,
+            "hipCase_rollCase": 0.0,
+            "Front_right_body_hipCase": 0.0,
+            "Front_right_body_kneeCase": 0.0,
+            "Front_right_body_upper": 0.0,
+            "Front_right_body_lower": 0.0,
+            "Front_right_body_carrier": 0.0,
+            "Front_right_body_foot": 0.0,
+            "Front_right_body_rollCase": 0.0,
+            "Front_left_body_hipCase": 0.0,
+            "Front_left_body_kneeCase": 0.0,
+            "Front_left_body_upper": 0.0,
+            "Front_left_body_lower": 0.0,
+            "Front_left_body_carrier": 0.0,
+            "Front_left_body_foot": 0.0,
+            "Front_left_body_rollCase": 0.0,
+            "Rear_right_body_hipCase": 0.0,
+            "Rear_right_body_kneeCase": 0.0,
+            "Rear_right_body_upper": 0.0,
+            "Rear_right_body_lower": 0.0,
+            "Rear_right_body_carrier": 0.0,
+            "Rear_right_body_foot": 0.0,
+            "Rear_right_body_rollCase": 0.0,
+            "Rear_left_body_hipCase": 0.0,
+            "Rear_left_body_kneeCase": 0.0,
+            "Rear_left_body_upper": 0.0,
+            "Rear_left_body_lower": 0.0,
+            "Rear_left_body_carrier": 0.0,
+            "Rear_left_body_foot": 0.0,
+            "Rear_left_body_rollCase": 0.0
+          },
+          "hip_case_fixed_body_gap_mm": 2.160314915326638,
+          "failures": {}
+        },
+        {
+          "kind": "ankle_workspace",
+          "relative_x_mm": 0,
+          "height_change_mm": -5,
+          "pose": {
+            "thigh": 121.44985360194815,
+            "shin": 71.07608057843328,
+            "roll": 4
+          },
+          "overlap_mm3": {
+            "upper_lower": 0.0,
+            "upper_kneeCase": 0.0,
+            "upper_hipCase": 0.0,
+            "carrier_upper": 0.0,
+            "carrier_hipCase": 0.0,
+            "hipCase_rollCase": 0.0,
+            "Front_right_body_hipCase": 0.0,
+            "Front_right_body_kneeCase": 0.0,
+            "Front_right_body_upper": 0.0,
+            "Front_right_body_lower": 0.0,
+            "Front_right_body_carrier": 0.0,
+            "Front_right_body_foot": 0.0,
+            "Front_right_body_rollCase": 0.0,
+            "Front_left_body_hipCase": 0.0,
+            "Front_left_body_kneeCase": 0.0,
+            "Front_left_body_upper": 0.0,
+            "Front_left_body_lower": 0.0,
+            "Front_left_body_carrier": 0.0,
+            "Front_left_body_foot": 0.0,
+            "Front_left_body_rollCase": 0.0,
+            "Rear_right_body_hipCase": 0.0,
+            "Rear_right_body_kneeCase": 0.0,
+            "Rear_right_body_upper": 0.0,
+            "Rear_right_body_lower": 0.0,
+            "Rear_right_body_carrier": 0.0,
+            "Rear_right_body_foot": 0.0,
+            "Rear_right_body_rollCase": 0.0,
+            "Rear_left_body_hipCase": 0.0,
+            "Rear_left_body_kneeCase": 0.0,
+            "Rear_left_body_upper": 0.0,
+            "Rear_left_body_lower": 0.0,
+            "Rear_left_body_carrier": 0.0,
+            "Rear_left_body_foot": 0.0,
+            "Rear_left_body_rollCase": 0.0
+          },
+          "hip_case_fixed_body_gap_mm": 2.153460816545296,
+          "failures": {}
+        },
+        {
+          "kind": "ankle_workspace",
+          "relative_x_mm": 0,
+          "height_change_mm": -5,
+          "pose": {
+            "thigh": 121.44985360194815,
+            "shin": 71.07608057843328,
+            "roll": 6
+          },
+          "overlap_mm3": {
+            "upper_lower": 0.0,
+            "upper_kneeCase": 0.0,
+            "upper_hipCase": 0.0,
+            "carrier_upper": 0.0,
+            "carrier_hipCase": 0.0,
+            "hipCase_rollCase": 0.0,
+            "Front_right_body_hipCase": 0.0,
+            "Front_right_body_kneeCase": 0.0,
+            "Front_right_body_upper": 0.0,
+            "Front_right_body_lower": 0.0,
+            "Front_right_body_carrier": 0.0,
+            "Front_right_body_foot": 0.0,
+            "Front_right_body_rollCase": 0.0,
+            "Front_left_body_hipCase": 0.0,
+            "Front_left_body_kneeCase": 0.0,
+            "Front_left_body_upper": 0.0,
+            "Front_left_body_lower": 0.0,
+            "Front_left_body_carrier": 0.0,
+            "Front_left_body_foot": 0.0,
+            "Front_left_body_rollCase": 0.0,
+            "Rear_right_body_hipCase": 0.0,
+            "Rear_right_body_kneeCase": 0.0,
+            "Rear_right_body_upper": 0.0,
+            "Rear_right_body_lower": 0.0,
+            "Rear_right_body_carrier": 0.0,
+            "Rear_right_body_foot": 0.0,
+            "Rear_right_body_rollCase": 0.0,
+            "Rear_left_body_hipCase": 0.0,
+            "Rear_left_body_kneeCase": 0.0,
+            "Rear_left_body_upper": 0.0,
+            "Rear_left_body_lower": 0.0,
+            "Rear_left_body_carrier": 0.0,
+            "Rear_left_body_foot": 0.0,
+            "Rear_left_body_rollCase": 0.0
+          },
+          "hip_case_fixed_body_gap_mm": 2.1143986994919786,
+          "failures": {}
+        },
+        {
+          "kind": "ankle_workspace",
+          "relative_x_mm": 0,
+          "height_change_mm": -5,
+          "pose": {
+            "thigh": 121.44985360194815,
+            "shin": 71.07608057843328,
+            "roll": 8
+          },
+          "overlap_mm3": {
+            "upper_lower": 0.0,
+            "upper_kneeCase": 0.0,
+            "upper_hipCase": 0.0,
+            "carrier_upper": 0.0,
+            "carrier_hipCase": 0.0,
+            "hipCase_rollCase": 0.0,
+            "Front_right_body_hipCase": 0.0,
+            "Front_right_body_kneeCase": 0.0,
+            "Front_right_body_upper": 0.0,
+            "Front_right_body_lower": 0.0,
+            "Front_right_body_carrier": 0.0,
+            "Front_right_body_foot": 0.0,
+            "Front_right_body_rollCase": 0.0,
+            "Front_left_body_hipCase": 0.0,
+            "Front_left_body_kneeCase": 0.0,
+            "Front_left_body_upper": 0.0,
+            "Front_left_body_lower": 0.0,
+            "Front_left_body_carrier": 0.0,
+            "Front_left_body_foot": 0.0,
+            "Front_left_body_rollCase": 0.0,
+            "Rear_right_body_hipCase": 0.0,
+            "Rear_right_body_kneeCase": 0.0,
+            "Rear_right_body_upper": 0.0,
+            "Rear_right_body_lower": 0.0,
+            "Rear_right_body_carrier": 0.0,
+            "Rear_right_body_foot": 0.0,
+            "Rear_right_body_rollCase": 0.0,
+            "Rear_left_body_hipCase": 0.0,
+            "Rear_left_body_kneeCase": 0.0,
+            "Rear_left_body_upper": 0.0,
+            "Rear_left_body_lower": 0.0,
+            "Rear_left_body_carrier": 0.0,
+            "Rear_left_body_foot": 0.0,
+            "Rear_left_body_rollCase": 0.0
+          },
+          "hip_case_fixed_body_gap_mm": 2.160314915326638,
+          "failures": {}
+        },
+        {
+          "kind": "ankle_workspace",
+          "relative_x_mm": 0,
+          "height_change_mm": 0,
+          "pose": {
+            "thigh": 118.00000000000001,
+            "shin": 74.00000000000001,
+            "roll": 4
+          },
+          "overlap_mm3": {
+            "upper_lower": 0.0,
+            "upper_kneeCase": 0.0,
+            "upper_hipCase": 0.0,
+            "carrier_upper": 0.0,
+            "carrier_hipCase": 0.0,
+            "hipCase_rollCase": 0.0,
+            "Front_right_body_hipCase": 0.0,
+            "Front_right_body_kneeCase": 0.0,
+            "Front_right_body_upper": 0.0,
+            "Front_right_body_lower": 0.0,
+            "Front_right_body_carrier": 0.0,
+            "Front_right_body_foot": 0.0,
+            "Front_right_body_rollCase": 0.0,
+            "Front_left_body_hipCase": 0.0,
+            "Front_left_body_kneeCase": 0.0,
+            "Front_left_body_upper": 0.0,
+            "Front_left_body_lower": 0.0,
+            "Front_left_body_carrier": 0.0,
+            "Front_left_body_foot": 0.0,
+            "Front_left_body_rollCase": 0.0,
+            "Rear_right_body_hipCase": 0.0,
+            "Rear_right_body_kneeCase": 0.0,
+            "Rear_right_body_upper": 0.0,
+            "Rear_right_body_lower": 0.0,
+            "Rear_right_body_carrier": 0.0,
+            "Rear_right_body_foot": 0.0,
+            "Rear_right_body_rollCase": 0.0,
+            "Rear_left_body_hipCase": 0.0,
+            "Rear_left_body_kneeCase": 0.0,
+            "Rear_left_body_upper": 0.0,
+            "Rear_left_body_lower": 0.0,
+            "Rear_left_body_carrier": 0.0,
+            "Rear_left_body_foot": 0.0,
+            "Rear_left_body_rollCase": 0.0
+          },
+          "hip_case_fixed_body_gap_mm": 2.153460816545296,
+          "failures": {}
+        },
+        {
+          "kind": "ankle_workspace",
+          "relative_x_mm": 0,
+          "height_change_mm": 0,
+          "pose": {
+            "thigh": 118.00000000000001,
+            "shin": 74.00000000000001,
+            "roll": 6
+          },
+          "overlap_mm3": {
+            "upper_lower": 0.0,
+            "upper_kneeCase": 0.0,
+            "upper_hipCase": 0.0,
+            "carrier_upper": 0.0,
+            "carrier_hipCase": 0.0,
+            "hipCase_rollCase": 0.0,
+            "Front_right_body_hipCase": 0.0,
+            "Front_right_body_kneeCase": 0.0,
+            "Front_right_body_upper": 0.0,
+            "Front_right_body_lower": 0.0,
+            "Front_right_body_carrier": 0.0,
+            "Front_right_body_foot": 0.0,
+            "Front_right_body_rollCase": 0.0,
+            "Front_left_body_hipCase": 0.0,
+            "Front_left_body_kneeCase": 0.0,
+            "Front_left_body_upper": 0.0,
+            "Front_left_body_lower": 0.0,
+            "Front_left_body_carrier": 0.0,
+            "Front_left_body_foot": 0.0,
+            "Front_left_body_rollCase": 0.0,
+            "Rear_right_body_hipCase": 0.0,
+            "Rear_right_body_kneeCase": 0.0,
+            "Rear_right_body_upper": 0.0,
+            "Rear_right_body_lower": 0.0,
+            "Rear_right_body_carrier": 0.0,
+            "Rear_right_body_foot": 0.0,
+            "Rear_right_body_rollCase": 0.0,
+            "Rear_left_body_hipCase": 0.0,
+            "Rear_left_body_kneeCase": 0.0,
+            "Rear_left_body_upper": 0.0,
+            "Rear_left_body_lower": 0.0,
+            "Rear_left_body_carrier": 0.0,
+            "Rear_left_body_foot": 0.0,
+            "Rear_left_body_rollCase": 0.0
+          },
+          "hip_case_fixed_body_gap_mm": 2.1143986994919786,
+          "failures": {}
+        },
+        {
+          "kind": "ankle_workspace",
+          "relative_x_mm": 0,
+          "height_change_mm": 0,
+          "pose": {
+            "thigh": 118.00000000000001,
+            "shin": 74.00000000000001,
+            "roll": 8
+          },
+          "overlap_mm3": {
+            "upper_lower": 0.0,
+            "upper_kneeCase": 0.0,
+            "upper_hipCase": 0.0,
+            "carrier_upper": 0.0,
+            "carrier_hipCase": 0.0,
+            "hipCase_rollCase": 0.0,
+            "Front_right_body_hipCase": 0.0,
+            "Front_right_body_kneeCase": 0.0,
+            "Front_right_body_upper": 0.0,
+            "Front_right_body_lower": 0.0,
+            "Front_right_body_carrier": 0.0,
+            "Front_right_body_foot": 0.0,
+            "Front_right_body_rollCase": 0.0,
+            "Front_left_body_hipCase": 0.0,
+            "Front_left_body_kneeCase": 0.0,
+            "Front_left_body_upper": 0.0,
+            "Front_left_body_lower": 0.0,
+            "Front_left_body_carrier": 0.0,
+            "Front_left_body_foot": 0.0,
+            "Front_left_body_rollCase": 0.0,
+            "Rear_right_body_hipCase": 0.0,
+            "Rear_right_body_kneeCase": 0.0,
+            "Rear_right_body_upper": 0.0,
+            "Rear_right_body_lower": 0.0,
+            "Rear_right_body_carrier": 0.0,
+            "Rear_right_body_foot": 0.0,
+            "Rear_right_body_rollCase": 0.0,
+            "Rear_left_body_hipCase": 0.0,
+            "Rear_left_body_kneeCase": 0.0,
+            "Rear_left_body_upper": 0.0,
+            "Rear_left_body_lower": 0.0,
+            "Rear_left_body_carrier": 0.0,
+            "Rear_left_body_foot": 0.0,
+            "Rear_left_body_rollCase": 0.0
+          },
+          "hip_case_fixed_body_gap_mm": 2.160314915326638,
+          "failures": {}
+        },
+        {
+          "kind": "ankle_workspace",
+          "relative_x_mm": 0,
+          "height_change_mm": 5,
+          "pose": {
+            "thigh": 114.02451903656005,
+            "shin": 77.43230676324511,
+            "roll": 4
+          },
+          "overlap_mm3": {
+            "upper_lower": 0.0,
+            "upper_kneeCase": 0.0,
+            "upper_hipCase": 0.0,
+            "carrier_upper": 0.0,
+            "carrier_hipCase": 0.0,
+            "hipCase_rollCase": 0.0,
+            "Front_right_body_hipCase": 0.0,
+            "Front_right_body_kneeCase": 0.0,
+            "Front_right_body_upper": 0.0,
+            "Front_right_body_lower": 0.0,
+            "Front_right_body_carrier": 0.0,
+            "Front_right_body_foot": 0.0,
+            "Front_right_body_rollCase": 0.0,
+            "Front_left_body_hipCase": 0.0,
+            "Front_left_body_kneeCase": 0.0,
+            "Front_left_body_upper": 0.0,
+            "Front_left_body_lower": 0.0,
+            "Front_left_body_carrier": 0.0,
+            "Front_left_body_foot": 0.0,
+            "Front_left_body_rollCase": 0.0,
+            "Rear_right_body_hipCase": 0.0,
+            "Rear_right_body_kneeCase": 0.0,
+            "Rear_right_body_upper": 0.0,
+            "Rear_right_body_lower": 0.0,
+            "Rear_right_body_carrier": 0.0,
+            "Rear_right_body_foot": 0.0,
+            "Rear_right_body_rollCase": 0.0,
+            "Rear_left_body_hipCase": 0.0,
+            "Rear_left_body_kneeCase": 0.0,
+            "Rear_left_body_upper": 0.0,
+            "Rear_left_body_lower": 0.0,
+            "Rear_left_body_carrier": 0.0,
+            "Rear_left_body_foot": 0.0,
+            "Rear_left_body_rollCase": 0.0
+          },
+          "hip_case_fixed_body_gap_mm": 2.153460816545296,
+          "failures": {}
+        },
+        {
+          "kind": "ankle_workspace",
+          "relative_x_mm": 0,
+          "height_change_mm": 5,
+          "pose": {
+            "thigh": 114.02451903656005,
+            "shin": 77.43230676324511,
+            "roll": 6
+          },
+          "overlap_mm3": {
+            "upper_lower": 0.0,
+            "upper_kneeCase": 0.0,
+            "upper_hipCase": 0.0,
+            "carrier_upper": 0.0,
+            "carrier_hipCase": 0.0,
+            "hipCase_rollCase": 0.0,
+            "Front_right_body_hipCase": 0.0,
+            "Front_right_body_kneeCase": 0.0,
+            "Front_right_body_upper": 0.0,
+            "Front_right_body_lower": 0.0,
+            "Front_right_body_carrier": 0.0,
+            "Front_right_body_foot": 0.0,
+            "Front_right_body_rollCase": 0.0,
+            "Front_left_body_hipCase": 0.0,
+            "Front_left_body_kneeCase": 0.0,
+            "Front_left_body_upper": 0.0,
+            "Front_left_body_lower": 0.0,
+            "Front_left_body_carrier": 0.0,
+            "Front_left_body_foot": 0.0,
+            "Front_left_body_rollCase": 0.0,
+            "Rear_right_body_hipCase": 0.0,
+            "Rear_right_body_kneeCase": 0.0,
+            "Rear_right_body_upper": 0.0,
+            "Rear_right_body_lower": 0.0,
+            "Rear_right_body_carrier": 0.0,
+            "Rear_right_body_foot": 0.0,
+            "Rear_right_body_rollCase": 0.0,
+            "Rear_left_body_hipCase": 0.0,
+            "Rear_left_body_kneeCase": 0.0,
+            "Rear_left_body_upper": 0.0,
+            "Rear_left_body_lower": 0.0,
+            "Rear_left_body_carrier": 0.0,
+            "Rear_left_body_foot": 0.0,
+            "Rear_left_body_rollCase": 0.0
+          },
+          "hip_case_fixed_body_gap_mm": 2.1143986994919786,
+          "failures": {}
+        },
+        {
+          "kind": "ankle_workspace",
+          "relative_x_mm": 0,
+          "height_change_mm": 5,
+          "pose": {
+            "thigh": 114.02451903656005,
+            "shin": 77.43230676324511,
+            "roll": 8
+          },
+          "overlap_mm3": {
+            "upper_lower": 0.0,
+            "upper_kneeCase": 0.0,
+            "upper_hipCase": 0.0,
+            "carrier_upper": 0.0,
+            "carrier_hipCase": 0.0,
+            "hipCase_rollCase": 0.0,
+            "Front_right_body_hipCase": 0.0,
+            "Front_right_body_kneeCase": 0.0,
+            "Front_right_body_upper": 0.0,
+            "Front_right_body_lower": 0.0,
+            "Front_right_body_carrier": 0.0,
+            "Front_right_body_foot": 0.0,
+            "Front_right_body_rollCase": 0.0,
+            "Front_left_body_hipCase": 0.0,
+            "Front_left_body_kneeCase": 0.0,
+            "Front_left_body_upper": 0.0,
+            "Front_left_body_lower": 0.0,
+            "Front_left_body_carrier": 0.0,
+            "Front_left_body_foot": 0.0,
+            "Front_left_body_rollCase": 0.0,
+            "Rear_right_body_hipCase": 0.0,
+            "Rear_right_body_kneeCase": 0.0,
+            "Rear_right_body_upper": 0.0,
+            "Rear_right_body_lower": 0.0,
+            "Rear_right_body_carrier": 0.0,
+            "Rear_right_body_foot": 0.0,
+            "Rear_right_body_rollCase": 0.0,
+            "Rear_left_body_hipCase": 0.0,
+            "Rear_left_body_kneeCase": 0.0,
+            "Rear_left_body_upper": 0.0,
+            "Rear_left_body_lower": 0.0,
+            "Rear_left_body_carrier": 0.0,
+            "Rear_left_body_foot": 0.0,
+            "Rear_left_body_rollCase": 0.0
+          },
+          "hip_case_fixed_body_gap_mm": 2.160314915326638,
+          "failures": {}
+        },
+        {
+          "kind": "ankle_workspace",
+          "relative_x_mm": 45,
+          "height_change_mm": -5,
+          "pose": {
+            "thigh": 108.20464018084664,
+            "shin": 58.845981791432465,
+            "roll": 4
+          },
+          "overlap_mm3": {
+            "upper_lower": 0.0,
+            "upper_kneeCase": 0.0,
+            "upper_hipCase": 0.0,
+            "carrier_upper": 0.0,
+            "carrier_hipCase": 0.0,
+            "hipCase_rollCase": 0.0,
+            "Front_right_body_hipCase": 0.0,
+            "Front_right_body_kneeCase": 0.0,
+            "Front_right_body_upper": 0.0,
+            "Front_right_body_lower": 0.0,
+            "Front_right_body_carrier": 0.0,
+            "Front_right_body_foot": 0.0,
+            "Front_right_body_rollCase": 0.0,
+            "Front_left_body_hipCase": 0.0,
+            "Front_left_body_kneeCase": 0.0,
+            "Front_left_body_upper": 0.0,
+            "Front_left_body_lower": 0.0,
+            "Front_left_body_carrier": 0.0,
+            "Front_left_body_foot": 0.0,
+            "Front_left_body_rollCase": 0.0,
+            "Rear_right_body_hipCase": 0.0,
+            "Rear_right_body_kneeCase": 0.0,
+            "Rear_right_body_upper": 0.0,
+            "Rear_right_body_lower": 0.0,
+            "Rear_right_body_carrier": 0.0,
+            "Rear_right_body_foot": 0.0,
+            "Rear_right_body_rollCase": 0.0,
+            "Rear_left_body_hipCase": 0.0,
+            "Rear_left_body_kneeCase": 0.0,
+            "Rear_left_body_upper": 0.0,
+            "Rear_left_body_lower": 0.0,
+            "Rear_left_body_carrier": 0.0,
+            "Rear_left_body_foot": 0.0,
+            "Rear_left_body_rollCase": 0.0
+          },
+          "hip_case_fixed_body_gap_mm": 2.153460816545296,
+          "failures": {}
+        },
+        {
+          "kind": "ankle_workspace",
+          "relative_x_mm": 45,
+          "height_change_mm": -5,
+          "pose": {
+            "thigh": 108.20464018084664,
+            "shin": 58.845981791432465,
+            "roll": 6
+          },
+          "overlap_mm3": {
+            "upper_lower": 0.0,
+            "upper_kneeCase": 0.0,
+            "upper_hipCase": 0.0,
+            "carrier_upper": 0.0,
+            "carrier_hipCase": 0.0,
+            "hipCase_rollCase": 0.0,
+            "Front_right_body_hipCase": 0.0,
+            "Front_right_body_kneeCase": 0.0,
+            "Front_right_body_upper": 0.0,
+            "Front_right_body_lower": 0.0,
+            "Front_right_body_carrier": 0.0,
+            "Front_right_body_foot": 0.0,
+            "Front_right_body_rollCase": 0.0,
+            "Front_left_body_hipCase": 0.0,
+            "Front_left_body_kneeCase": 0.0,
+            "Front_left_body_upper": 0.0,
+            "Front_left_body_lower": 0.0,
+            "Front_left_body_carrier": 0.0,
+            "Front_left_body_foot": 0.0,
+            "Front_left_body_rollCase": 0.0,
+            "Rear_right_body_hipCase": 0.0,
+            "Rear_right_body_kneeCase": 0.0,
+            "Rear_right_body_upper": 0.0,
+            "Rear_right_body_lower": 0.0,
+            "Rear_right_body_carrier": 0.0,
+            "Rear_right_body_foot": 0.0,
+            "Rear_right_body_rollCase": 0.0,
+            "Rear_left_body_hipCase": 0.0,
+            "Rear_left_body_kneeCase": 0.0,
+            "Rear_left_body_upper": 0.0,
+            "Rear_left_body_lower": 0.0,
+            "Rear_left_body_carrier": 0.0,
+            "Rear_left_body_foot": 0.0,
+            "Rear_left_body_rollCase": 0.0
+          },
+          "hip_case_fixed_body_gap_mm": 2.1143986994919786,
+          "failures": {}
+        },
+        {
+          "kind": "ankle_workspace",
+          "relative_x_mm": 45,
+          "height_change_mm": -5,
+          "pose": {
+            "thigh": 108.20464018084664,
+            "shin": 58.845981791432465,
+            "roll": 8
+          },
+          "overlap_mm3": {
+            "upper_lower": 0.0,
+            "upper_kneeCase": 0.0,
+            "upper_hipCase": 0.0,
+            "carrier_upper": 0.0,
+            "carrier_hipCase": 0.0,
+            "hipCase_rollCase": 0.0,
+            "Front_right_body_hipCase": 0.0,
+            "Front_right_body_kneeCase": 0.0,
+            "Front_right_body_upper": 0.0,
+            "Front_right_body_lower": 0.0,
+            "Front_right_body_carrier": 0.0,
+            "Front_right_body_foot": 0.0,
+            "Front_right_body_rollCase": 0.0,
+            "Front_left_body_hipCase": 0.0,
+            "Front_left_body_kneeCase": 0.0,
+            "Front_left_body_upper": 0.0,
+            "Front_left_body_lower": 0.0,
+            "Front_left_body_carrier": 0.0,
+            "Front_left_body_foot": 0.0,
+            "Front_left_body_rollCase": 0.0,
+            "Rear_right_body_hipCase": 0.0,
+            "Rear_right_body_kneeCase": 0.0,
+            "Rear_right_body_upper": 0.0,
+            "Rear_right_body_lower": 0.0,
+            "Rear_right_body_carrier": 0.0,
+            "Rear_right_body_foot": 0.0,
+            "Rear_right_body_rollCase": 0.0,
+            "Rear_left_body_hipCase": 0.0,
+            "Rear_left_body_kneeCase": 0.0,
+            "Rear_left_body_upper": 0.0,
+            "Rear_left_body_lower": 0.0,
+            "Rear_left_body_carrier": 0.0,
+            "Rear_left_body_foot": 0.0,
+            "Rear_left_body_rollCase": 0.0
+          },
+          "hip_case_fixed_body_gap_mm": 2.160314915326638,
+          "failures": {}
+        },
+        {
+          "kind": "ankle_workspace",
+          "relative_x_mm": 45,
+          "height_change_mm": 0,
+          "pose": {
+            "thigh": 105.00134176747362,
+            "shin": 62.13015029356069,
+            "roll": 4
+          },
+          "overlap_mm3": {
+            "upper_lower": 0.0,
+            "upper_kneeCase": 0.0,
+            "upper_hipCase": 0.0,
+            "carrier_upper": 0.0,
+            "carrier_hipCase": 0.0,
+            "hipCase_rollCase": 0.0,
+            "Front_right_body_hipCase": 0.0,
+            "Front_right_body_kneeCase": 0.0,
+            "Front_right_body_upper": 0.0,
+            "Front_right_body_lower": 0.0,
+            "Front_right_body_carrier": 0.0,
+            "Front_right_body_foot": 0.0,
+            "Front_right_body_rollCase": 0.0,
+            "Front_left_body_hipCase": 0.0,
+            "Front_left_body_kneeCase": 0.0,
+            "Front_left_body_upper": 0.0,
+            "Front_left_body_lower": 0.0,
+            "Front_left_body_carrier": 0.0,
+            "Front_left_body_foot": 0.0,
+            "Front_left_body_rollCase": 0.0,
+            "Rear_right_body_hipCase": 0.0,
+            "Rear_right_body_kneeCase": 0.0,
+            "Rear_right_body_upper": 0.0,
+            "Rear_right_body_lower": 0.0,
+            "Rear_right_body_carrier": 0.0,
+            "Rear_right_body_foot": 0.0,
+            "Rear_right_body_rollCase": 0.0,
+            "Rear_left_body_hipCase": 0.0,
+            "Rear_left_body_kneeCase": 0.0,
+            "Rear_left_body_upper": 0.0,
+            "Rear_left_body_lower": 0.0,
+            "Rear_left_body_carrier": 0.0,
+            "Rear_left_body_foot": 0.0,
+            "Rear_left_body_rollCase": 0.0
+          },
+          "hip_case_fixed_body_gap_mm": 2.153460816545296,
+          "failures": {}
+        },
+        {
+          "kind": "ankle_workspace",
+          "relative_x_mm": 45,
+          "height_change_mm": 0,
+          "pose": {
+            "thigh": 105.00134176747362,
+            "shin": 62.13015029356069,
+            "roll": 6
+          },
+          "overlap_mm3": {
+            "upper_lower": 0.0,
+            "upper_kneeCase": 0.0,
+            "upper_hipCase": 0.0,
+            "carrier_upper": 0.0,
+            "carrier_hipCase": 0.0,
+            "hipCase_rollCase": 0.0,
+            "Front_right_body_hipCase": 0.0,
+            "Front_right_body_kneeCase": 0.0,
+            "Front_right_body_upper": 0.0,
+            "Front_right_body_lower": 0.0,
+            "Front_right_body_carrier": 0.0,
+            "Front_right_body_foot": 0.0,
+            "Front_right_body_rollCase": 0.0,
+            "Front_left_body_hipCase": 0.0,
+            "Front_left_body_kneeCase": 0.0,
+            "Front_left_body_upper": 0.0,
+            "Front_left_body_lower": 0.0,
+            "Front_left_body_carrier": 0.0,
+            "Front_left_body_foot": 0.0,
+            "Front_left_body_rollCase": 0.0,
+            "Rear_right_body_hipCase": 0.0,
+            "Rear_right_body_kneeCase": 0.0,
+            "Rear_right_body_upper": 0.0,
+            "Rear_right_body_lower": 0.0,
+            "Rear_right_body_carrier": 0.0,
+            "Rear_right_body_foot": 0.0,
+            "Rear_right_body_rollCase": 0.0,
+            "Rear_left_body_hipCase": 0.0,
+            "Rear_left_body_kneeCase": 0.0,
+            "Rear_left_body_upper": 0.0,
+            "Rear_left_body_lower": 0.0,
+            "Rear_left_body_carrier": 0.0,
+            "Rear_left_body_foot": 0.0,
+            "Rear_left_body_rollCase": 0.0
+          },
+          "hip_case_fixed_body_gap_mm": 2.1143986994919786,
+          "failures": {}
+        },
+        {
+          "kind": "ankle_workspace",
+          "relative_x_mm": 45,
+          "height_change_mm": 0,
+          "pose": {
+            "thigh": 105.00134176747362,
+            "shin": 62.13015029356069,
+            "roll": 8
+          },
+          "overlap_mm3": {
+            "upper_lower": 0.0,
+            "upper_kneeCase": 0.0,
+            "upper_hipCase": 0.0,
+            "carrier_upper": 0.0,
+            "carrier_hipCase": 0.0,
+            "hipCase_rollCase": 0.0,
+            "Front_right_body_hipCase": 0.0,
+            "Front_right_body_kneeCase": 0.0,
+            "Front_right_body_upper": 0.0,
+            "Front_right_body_lower": 0.0,
+            "Front_right_body_carrier": 0.0,
+            "Front_right_body_foot": 0.0,
+            "Front_right_body_rollCase": 0.0,
+            "Front_left_body_hipCase": 0.0,
+            "Front_left_body_kneeCase": 0.0,
+            "Front_left_body_upper": 0.0,
+            "Front_left_body_lower": 0.0,
+            "Front_left_body_carrier": 0.0,
+            "Front_left_body_foot": 0.0,
+            "Front_left_body_rollCase": 0.0,
+            "Rear_right_body_hipCase": 0.0,
+            "Rear_right_body_kneeCase": 0.0,
+            "Rear_right_body_upper": 0.0,
+            "Rear_right_body_lower": 0.0,
+            "Rear_right_body_carrier": 0.0,
+            "Rear_right_body_foot": 0.0,
+            "Rear_right_body_rollCase": 0.0,
+            "Rear_left_body_hipCase": 0.0,
+            "Rear_left_body_kneeCase": 0.0,
+            "Rear_left_body_upper": 0.0,
+            "Rear_left_body_lower": 0.0,
+            "Rear_left_body_carrier": 0.0,
+            "Rear_left_body_foot": 0.0,
+            "Rear_left_body_rollCase": 0.0
+          },
+          "hip_case_fixed_body_gap_mm": 2.160314915326638,
+          "failures": {}
+        },
+        {
+          "kind": "ankle_workspace",
+          "relative_x_mm": 45,
+          "height_change_mm": 5,
+          "pose": {
+            "thigh": 101.21673581717725,
+            "shin": 65.94710677956921,
+            "roll": 4
+          },
+          "overlap_mm3": {
+            "upper_lower": 0.0,
+            "upper_kneeCase": 0.0,
+            "upper_hipCase": 0.0,
+            "carrier_upper": 0.0,
+            "carrier_hipCase": 0.0,
+            "hipCase_rollCase": 0.0,
+            "Front_right_body_hipCase": 0.0,
+            "Front_right_body_kneeCase": 0.0,
+            "Front_right_body_upper": 0.0,
+            "Front_right_body_lower": 0.0,
+            "Front_right_body_carrier": 0.0,
+            "Front_right_body_foot": 0.0,
+            "Front_right_body_rollCase": 0.0,
+            "Front_left_body_hipCase": 0.0,
+            "Front_left_body_kneeCase": 0.0,
+            "Front_left_body_upper": 0.0,
+            "Front_left_body_lower": 0.0,
+            "Front_left_body_carrier": 0.0,
+            "Front_left_body_foot": 0.0,
+            "Front_left_body_rollCase": 0.0,
+            "Rear_right_body_hipCase": 0.0,
+            "Rear_right_body_kneeCase": 0.0,
+            "Rear_right_body_upper": 0.0,
+            "Rear_right_body_lower": 0.0,
+            "Rear_right_body_carrier": 0.0,
+            "Rear_right_body_foot": 0.0,
+            "Rear_right_body_rollCase": 0.0,
+            "Rear_left_body_hipCase": 0.0,
+            "Rear_left_body_kneeCase": 0.0,
+            "Rear_left_body_upper": 0.0,
+            "Rear_left_body_lower": 0.0,
+            "Rear_left_body_carrier": 0.0,
+            "Rear_left_body_foot": 0.0,
+            "Rear_left_body_rollCase": 0.0
+          },
+          "hip_case_fixed_body_gap_mm": 2.153460816545296,
+          "failures": {}
+        },
+        {
+          "kind": "ankle_workspace",
+          "relative_x_mm": 45,
+          "height_change_mm": 5,
+          "pose": {
+            "thigh": 101.21673581717725,
+            "shin": 65.94710677956921,
+            "roll": 6
+          },
+          "overlap_mm3": {
+            "upper_lower": 0.0,
+            "upper_kneeCase": 0.0,
+            "upper_hipCase": 0.0,
+            "carrier_upper": 0.0,
+            "carrier_hipCase": 0.0,
+            "hipCase_rollCase": 0.0,
+            "Front_right_body_hipCase": 0.0,
+            "Front_right_body_kneeCase": 0.0,
+            "Front_right_body_upper": 0.0,
+            "Front_right_body_lower": 0.0,
+            "Front_right_body_carrier": 0.0,
+            "Front_right_body_foot": 0.0,
+            "Front_right_body_rollCase": 0.0,
+            "Front_left_body_hipCase": 0.0,
+            "Front_left_body_kneeCase": 0.0,
+            "Front_left_body_upper": 0.0,
+            "Front_left_body_lower": 0.0,
+            "Front_left_body_carrier": 0.0,
+            "Front_left_body_foot": 0.0,
+            "Front_left_body_rollCase": 0.0,
+            "Rear_right_body_hipCase": 0.0,
+            "Rear_right_body_kneeCase": 0.0,
+            "Rear_right_body_upper": 0.0,
+            "Rear_right_body_lower": 0.0,
+            "Rear_right_body_carrier": 0.0,
+            "Rear_right_body_foot": 0.0,
+            "Rear_right_body_rollCase": 0.0,
+            "Rear_left_body_hipCase": 0.0,
+            "Rear_left_body_kneeCase": 0.0,
+            "Rear_left_body_upper": 0.0,
+            "Rear_left_body_lower": 0.0,
+            "Rear_left_body_carrier": 0.0,
+            "Rear_left_body_foot": 0.0,
+            "Rear_left_body_rollCase": 0.0
+          },
+          "hip_case_fixed_body_gap_mm": 2.1143986994919786,
+          "failures": {}
+        },
+        {
+          "kind": "ankle_workspace",
+          "relative_x_mm": 45,
+          "height_change_mm": 5,
+          "pose": {
+            "thigh": 101.21673581717725,
+            "shin": 65.94710677956921,
+            "roll": 8
+          },
+          "overlap_mm3": {
+            "upper_lower": 0.0,
+            "upper_kneeCase": 0.0,
+            "upper_hipCase": 0.0,
+            "carrier_upper": 0.0,
+            "carrier_hipCase": 0.0,
+            "hipCase_rollCase": 0.0,
+            "Front_right_body_hipCase": 0.0,
+            "Front_right_body_kneeCase": 0.0,
+            "Front_right_body_upper": 0.0,
+            "Front_right_body_lower": 0.0,
+            "Front_right_body_carrier": 0.0,
+            "Front_right_body_foot": 0.0,
+            "Front_right_body_rollCase": 0.0,
+            "Front_left_body_hipCase": 0.0,
+            "Front_left_body_kneeCase": 0.0,
+            "Front_left_body_upper": 0.0,
+            "Front_left_body_lower": 0.0,
+            "Front_left_body_carrier": 0.0,
+            "Front_left_body_foot": 0.0,
+            "Front_left_body_rollCase": 0.0,
+            "Rear_right_body_hipCase": 0.0,
+            "Rear_right_body_kneeCase": 0.0,
+            "Rear_right_body_upper": 0.0,
+            "Rear_right_body_lower": 0.0,
+            "Rear_right_body_carrier": 0.0,
+            "Rear_right_body_foot": 0.0,
+            "Rear_right_body_rollCase": 0.0,
+            "Rear_left_body_hipCase": 0.0,
+            "Rear_left_body_kneeCase": 0.0,
+            "Rear_left_body_upper": 0.0,
+            "Rear_left_body_lower": 0.0,
+            "Rear_left_body_carrier": 0.0,
+            "Rear_left_body_foot": 0.0,
+            "Rear_left_body_rollCase": 0.0
+          },
+          "hip_case_fixed_body_gap_mm": 2.160314915326638,
+          "failures": {}
+        },
+        {
+          "kind": "fixed_sole_crouch",
+          "body_lowering_mm": 0,
+          "ik_residual_mm": 1.931670462321988e-10,
+          "pose": {
+            "thigh": 118.0,
+            "shin": 74.0,
+            "roll": 6.0
+          },
+          "overlap_mm3": {
+            "upper_lower": 0.0,
+            "upper_kneeCase": 0.0,
+            "upper_hipCase": 0.0,
+            "carrier_upper": 0.0,
+            "carrier_hipCase": 0.0,
+            "hipCase_rollCase": 0.0,
+            "Front_right_body_hipCase": 0.0,
+            "Front_right_body_kneeCase": 0.0,
+            "Front_right_body_upper": 0.0,
+            "Front_right_body_lower": 0.0,
+            "Front_right_body_carrier": 0.0,
+            "Front_right_body_foot": 0.0,
+            "Front_right_body_rollCase": 0.0,
+            "Front_left_body_hipCase": 0.0,
+            "Front_left_body_kneeCase": 0.0,
+            "Front_left_body_upper": 0.0,
+            "Front_left_body_lower": 0.0,
+            "Front_left_body_carrier": 0.0,
+            "Front_left_body_foot": 0.0,
+            "Front_left_body_rollCase": 0.0,
+            "Rear_right_body_hipCase": 0.0,
+            "Rear_right_body_kneeCase": 0.0,
+            "Rear_right_body_upper": 0.0,
+            "Rear_right_body_lower": 0.0,
+            "Rear_right_body_carrier": 0.0,
+            "Rear_right_body_foot": 0.0,
+            "Rear_right_body_rollCase": 0.0,
+            "Rear_left_body_hipCase": 0.0,
+            "Rear_left_body_kneeCase": 0.0,
+            "Rear_left_body_upper": 0.0,
+            "Rear_left_body_lower": 0.0,
+            "Rear_left_body_carrier": 0.0,
+            "Rear_left_body_foot": 0.0,
+            "Rear_left_body_rollCase": 0.0
+          },
+          "hip_case_fixed_body_gap_mm": 2.1143986994919786,
+          "failures": {}
+        },
+        {
+          "kind": "fixed_sole_crouch",
+          "body_lowering_mm": 50,
+          "ik_residual_mm": 3.846114713327343e-07,
+          "pose": {
+            "thigh": 145.72472021281678,
+            "shin": 55.61850258299888,
+            "roll": 7.494696205744681
+          },
+          "overlap_mm3": {
+            "upper_lower": 0.0,
+            "upper_kneeCase": 0.0,
+            "upper_hipCase": 0.0,
+            "carrier_upper": 0.0,
+            "carrier_hipCase": 0.0,
+            "hipCase_rollCase": 0.0,
+            "Front_right_body_hipCase": 0.0,
+            "Front_right_body_kneeCase": 0.0,
+            "Front_right_body_upper": 0.0,
+            "Front_right_body_lower": 0.0,
+            "Front_right_body_carrier": 0.0,
+            "Front_right_body_foot": 0.0,
+            "Front_right_body_rollCase": 0.0,
+            "Front_left_body_hipCase": 0.0,
+            "Front_left_body_kneeCase": 0.0,
+            "Front_left_body_upper": 0.0,
+            "Front_left_body_lower": 0.0,
+            "Front_left_body_carrier": 0.0,
+            "Front_left_body_foot": 0.0,
+            "Front_left_body_rollCase": 0.0,
+            "Rear_right_body_hipCase": 0.0,
+            "Rear_right_body_kneeCase": 0.0,
+            "Rear_right_body_upper": 0.0,
+            "Rear_right_body_lower": 0.0,
+            "Rear_right_body_carrier": 0.0,
+            "Rear_right_body_foot": 0.0,
+            "Rear_right_body_rollCase": 0.0,
+            "Rear_left_body_hipCase": 0.0,
+            "Rear_left_body_kneeCase": 0.0,
+            "Rear_left_body_upper": 0.0,
+            "Rear_left_body_lower": 0.0,
+            "Rear_left_body_carrier": 0.0,
+            "Rear_left_body_foot": 0.0,
+            "Rear_left_body_rollCase": 0.0
+          },
+          "hip_case_fixed_body_gap_mm": 2.145939952952052,
+          "failures": {}
+        },
+        {
+          "kind": "fixed_sole_crouch",
+          "body_lowering_mm": 100,
+          "ik_residual_mm": 1.5554775538386384e-10,
+          "pose": {
+            "thigh": 168.60190561735644,
+            "shin": 46.51812335480522,
+            "roll": 10.00637912828554
+          },
+          "overlap_mm3": {
+            "upper_lower": 0.0,
+            "upper_kneeCase": 0.0,
+            "upper_hipCase": 0.0,
+            "carrier_upper": 0.0,
+            "carrier_hipCase": 0.0,
+            "hipCase_rollCase": 0.0,
+            "Front_right_body_hipCase": 0.0,
+            "Front_right_body_kneeCase": 0.0,
+            "Front_right_body_upper": 0.0,
+            "Front_right_body_lower": 0.0,
+            "Front_right_body_carrier": 0.0,
+            "Front_right_body_foot": 0.0,
+            "Front_right_body_rollCase": 0.0,
+            "Front_left_body_hipCase": 0.0,
+            "Front_left_body_kneeCase": 0.0,
+            "Front_left_body_upper": 0.0,
+            "Front_left_body_lower": 0.0,
+            "Front_left_body_carrier": 0.0,
+            "Front_left_body_foot": 0.0,
+            "Front_left_body_rollCase": 0.0,
+            "Rear_right_body_hipCase": 0.0,
+            "Rear_right_body_kneeCase": 0.0,
+            "Rear_right_body_upper": 0.0,
+            "Rear_right_body_lower": 0.0,
+            "Rear_right_body_carrier": 0.0,
+            "Rear_right_body_foot": 0.0,
+            "Rear_right_body_rollCase": 0.0,
+            "Rear_left_body_hipCase": 0.0,
+            "Rear_left_body_kneeCase": 0.0,
+            "Rear_left_body_upper": 0.0,
+            "Rear_left_body_lower": 0.0,
+            "Rear_left_body_carrier": 0.0,
+            "Rear_left_body_foot": 0.0,
+            "Rear_left_body_rollCase": 0.0
+          },
+          "hip_case_fixed_body_gap_mm": 1.8303061202784008,
+          "failures": {}
+        }
+      ],
+      "minimum_hip_case_fixed_body_gap_mm": 1.8303061202784008
+    },
+    "interfaces": {
+      "horn_pair_spacing_mm": 15.0,
+      "policy": "No joint centres, stock-horn pads or servo mounting interfaces are intentionally changed.",
+      "protected_region_evidence": [
+        {
+          "source": "speed_body_notes.json",
+          "report": {
+            "groups": {
+              "chassis": {
+                "old_cm3": 197.06245428937257,
+                "new_cm3": 160.670132532886,
+                "removed_percent": 18.46740511160333
+              },
+              "hood": {
+                "old_cm3": 64.96870433059549,
+                "new_cm3": 40.45664952277915,
+                "removed_percent": 37.729019010577616
+              },
+              "side_panels": {
+                "old_cm3": 30.895531077989855,
+                "new_cm3": 25.453007344408498,
+                "removed_percent": 17.615893120085058
+              },
+              "electronics_trays": {
+                "old_cm3": 53.62992754937421,
+                "new_cm3": 46.82048916767116,
+                "removed_percent": 12.697086669442093
+              }
+            },
+            "parts": [
+              {
+                "name": "Chassis_rear",
+                "status": "Error.NoError",
+                "components": 1,
+                "cm3": 60.40238324100257,
+                "dimensions_mm": [
+                  179.36034230720813,
+                  128.0,
+                  47.0
+                ]
+              },
+              {
+                "name": "Chassis_front",
+                "status": "Error.NoError",
+                "components": 1,
+                "cm3": 87.18893156876253,
+                "dimensions_mm": [
+                  179.99999999947548,
+                  128.0,
+                  46.166666666666664
+                ]
+              },
+              {
+                "name": "Chassis_splice_left",
+                "status": "Error.NoError",
+                "components": 1,
+                "cm3": 6.53940886156045,
+                "dimensions_mm": [
+                  52.0,
+                  21.80000000447035,
+                  6.2
+                ]
+              },
+              {
+                "name": "Chassis_splice_right",
+                "status": "Error.NoError",
+                "components": 1,
+                "cm3": 6.53940886156045,
+                "dimensions_mm": [
+                  52.0,
+                  21.80000000447035,
+                  6.2
+                ]
+              },
+              {
+                "name": "Vented_hood_rear",
+                "status": "Error.NoError",
+                "components": 1,
+                "cm3": 21.78024933085242,
+                "dimensions_mm": [
+                  177.10714285714286,
+                  115.0,
+                  31.0
+                ]
+              },
+              {
+                "name": "Vented_hood_front",
+                "status": "Error.NoError",
+                "components": 1,
+                "cm3": 18.67640019192673,
+                "dimensions_mm": [
+                  166.67142857142858,
+                  115.0,
+                  31.0
+                ]
+              },
+              {
+                "name": "Right front side cover",
+                "status": "Error.NoError",
+                "components": 1,
+                "cm3": 6.363251836102124,
+                "dimensions_mm": [
+                  59.0,
+                  34.5,
+                  70.63263157894737
+                ]
+              },
+              {
+                "name": "Left front side cover",
+                "status": "Error.NoError",
+                "components": 1,
+                "cm3": 6.3632518361021235,
+                "dimensions_mm": [
+                  59.0,
+                  34.5,
+                  70.63263157894737
+                ]
+              },
+              {
+                "name": "Right rear side cover",
+                "status": "Error.NoError",
+                "components": 1,
+                "cm3": 6.363251836102125,
+                "dimensions_mm": [
+                  59.0,
+                  34.5,
+                  70.63263157894737
+                ]
+              },
+              {
+                "name": "Left rear side cover",
+                "status": "Error.NoError",
+                "components": 1,
+                "cm3": 6.3632518361021235,
+                "dimensions_mm": [
+                  59.0,
+                  34.5,
+                  70.63263157894737
+                ]
+              },
+              {
+                "name": "Battery_sled",
+                "status": "Error.NoError",
+                "components": 1,
+                "cm3": 10.766792098844949,
+                "dimensions_mm": [
+                  138.7,
+                  67.0,
+                  7.5
+                ]
+              },
+              {
+                "name": "Pi_case_sled",
+                "status": "Error.NoError",
+                "components": 1,
+                "cm3": 13.22525101091395,
+                "dimensions_mm": [
+                  130.0,
+                  88.0,
+                  6.799999999999997
+                ]
+              },
+              {
+                "name": "Rear_power_shelf_lower",
+                "status": "Error.NoError",
+                "components": 1,
+                "cm3": 3.0806686599155437,
+                "dimensions_mm": [
+                  38.0,
+                  68.0,
+                  2.5999999999999996
+                ]
+              },
+              {
+                "name": "Rear_power_shelf_upper",
+                "status": "Error.NoError",
+                "components": 1,
+                "cm3": 3.0806686599155477,
+                "dimensions_mm": [
+                  38.0,
+                  68.0,
+                  2.6000000000000014
+                ]
+              },
+              {
+                "name": "Rear_logic_supply_shelf",
+                "status": "Error.NoError",
+                "components": 1,
+                "cm3": 3.0806686599155477,
+                "dimensions_mm": [
+                  38.0,
+                  68.0,
+                  2.6000000000000014
+                ]
+              },
+              {
+                "name": "WAGO_5V_shelf",
+                "status": "Error.NoError",
+                "components": 1,
+                "cm3": 6.300209983752763,
+                "dimensions_mm": [
+                  38.0,
+                  68.0,
+                  12.200000000000003
+                ]
+              },
+              {
+                "name": "Front_control_shelf_lower",
+                "status": "Error.NoError",
+                "components": 1,
+                "cm3": 3.6431150472064324,
+                "dimensions_mm": [
+                  42.0,
+                  72.0,
+                  2.8000000000000007
+                ]
+              },
+              {
+                "name": "Front_control_shelf_upper",
+                "status": "Error.NoError",
+                "components": 1,
+                "cm3": 3.6431150472064258,
+                "dimensions_mm": [
+                  42.0,
+                  72.0,
+                  2.799999999999997
+                ]
+              }
+            ],
+            "interface_checks": [
+              {
+                "part": "Chassis_rear",
+                "removed_from_protected_regions_mm3": 0.0
+              },
+              {
+                "part": "Chassis_front",
+                "removed_from_protected_regions_mm3": -8.970602038971265e-14
+              },
+              {
+                "part": "Chassis_splice_left",
+                "removed_from_protected_regions_mm3": 0.0
+              },
+              {
+                "part": "Chassis_splice_right",
+                "removed_from_protected_regions_mm3": 0.0
+              },
+              {
+                "part": "Vented_hood_rear",
+                "removed_from_protected_regions_mm3": 1.3322676295501878e-15
+              },
+              {
+                "part": "Vented_hood_front",
+                "removed_from_protected_regions_mm3": 3.552713678800501e-15
+              },
+              {
+                "part": "Right front side cover",
+                "removed_from_protected_regions_mm3": 0.0
+              },
+              {
+                "part": "Left front side cover",
+                "removed_from_protected_regions_mm3": 0.0
+              },
+              {
+                "part": "Right rear side cover",
+                "removed_from_protected_regions_mm3": 0.0
+              },
+              {
+                "part": "Left rear side cover",
+                "removed_from_protected_regions_mm3": 0.0
+              },
+              {
+                "part": "Battery_sled",
+                "removed_from_protected_regions_mm3": 0.0
+              },
+              {
+                "part": "Pi_case_sled",
+                "removed_from_protected_regions_mm3": 0.0
+              },
+              {
+                "part": "Rear_power_shelf_lower",
+                "removed_from_protected_regions_mm3": 0.0
+              },
+              {
+                "part": "Rear_power_shelf_upper",
+                "removed_from_protected_regions_mm3": 0.0
+              },
+              {
+                "part": "Rear_logic_supply_shelf",
+                "removed_from_protected_regions_mm3": 0.0
+              },
+              {
+                "part": "WAGO_5V_shelf",
+                "removed_from_protected_regions_mm3": 0.0
+              },
+              {
+                "part": "Front_control_shelf_lower",
+                "removed_from_protected_regions_mm3": 0.0
+              },
+              {
+                "part": "Front_control_shelf_upper",
+                "removed_from_protected_regions_mm3": 0.0
+              }
+            ],
+            "shoulder_bore_checks": [
+              {
+                "x_mm": -119.93445,
+                "side": "left",
+                "nominal_bore_diameter_mm": 3.4,
+                "test_diameter_mm": 3.3,
+                "occupied_bore_mm3": 0
+              },
+              {
+                "x_mm": -119.93445,
+                "side": "right",
+                "nominal_bore_diameter_mm": 3.4,
+                "test_diameter_mm": 3.3,
+                "occupied_bore_mm3": 0
+              },
+              {
+                "x_mm": -101.93445,
+                "side": "left",
+                "nominal_bore_diameter_mm": 3.4,
+                "test_diameter_mm": 3.3,
+                "occupied_bore_mm3": 0
+              },
+              {
+                "x_mm": -101.93445,
+                "side": "right",
+                "nominal_bore_diameter_mm": 3.4,
+                "test_diameter_mm": 3.3,
+                "occupied_bore_mm3": 0
+              },
+              {
+                "x_mm": 101.93445,
+                "side": "left",
+                "nominal_bore_diameter_mm": 3.4,
+                "test_diameter_mm": 3.3,
+                "occupied_bore_mm3": 0
+              },
+              {
+                "x_mm": 101.93445,
+                "side": "right",
+                "nominal_bore_diameter_mm": 3.4,
+                "test_diameter_mm": 3.3,
+                "occupied_bore_mm3": 0
+              },
+              {
+                "x_mm": 119.93445,
+                "side": "left",
+                "nominal_bore_diameter_mm": 3.4,
+                "test_diameter_mm": 3.3,
+                "occupied_bore_mm3": 0
+              },
+              {
+                "x_mm": 119.93445,
+                "side": "right",
+                "nominal_bore_diameter_mm": 3.4,
+                "test_diameter_mm": 3.3,
+                "occupied_bore_mm3": 0
+              }
+            ],
+            "interface_policy": "All existing mounting coordinates retained; no new actuator, battery or electronics required.",
+            "limitations": [
+              "CAD connectivity checks only, not a strength proof.",
+              "Open hood is a service guard rather than a weather seal.",
+              "Actual mass requires slicing; model volume is not filament mass."
+            ]
+          }
+        },
+        {
+          "source": "speed_leg_notes.json",
+          "report": {
+            "module": "work/original_dog/speed_legs.py",
+            "revision": "Rev G6 open-rib midspans",
+            "link_lengths_mm": [
+              108,
+              116
+            ],
+            "baseline_pivots_changed": false,
+            "stock_horn_pair_mm": [
+              -7.5,
+              7.5
+            ],
+            "parts": {
+              "thigh": {
+                "old_volume_cm3": 35.104348838826574,
+                "new_volume_cm3": 27.60284068583542,
+                "components": 1,
+                "status": "Error.NoError",
+                "new_outside_old_mm3": -2.1316282072803006e-14
+              },
+              "shin": {
+                "old_volume_cm3": 30.47239098022869,
+                "new_volume_cm3": 25.81319844736001,
+                "components": 1,
+                "status": "Error.NoError",
+                "new_outside_old_mm3": 3.301525719479059e-14
+              }
+            },
+            "removed_volume_inside_protected_interface_masks_mm3": {
+              "hip_horn_seat_and_access": 0.0,
+              "knee_horn_seat": 0.0,
+              "knee_ear_pad_and_fastener_zones": 0.0,
+              "knee_case_cradle_and_cable_end": 2.6645352591003757e-15,
+              "ankle_socket_zone": 0.0
+            },
+            "foot_unchanged_volume_difference_mm3": 0.0,
+            "selected_profile": "0.20mm / four walls /15% infill / supports off / same orientation as RevF control",
+            "limitations": [
+              "Prototype geometry; no material-strength, fatigue or physical gait validation.",
+              "Six-millimetre open rib sections need the one-leg load/endurance test before a full print.",
+              "Four-wall slicing adds opening perimeters; do not infer printed mass saving from CAD volume.",
+              "Four-millimetre and blind C-channel/hip-cup variants were rejected; they are not in the released module."
+            ],
+            "slice_comparison": {
+              "F_thigh": {
+                "filament_mm": 7535.375700000214,
+                "PLA_g": 22.474631218513508,
+                "time_s": 3788.288769700165,
+                "volume_cm3": 35.104348838826574
+              },
+              "F_shin": {
+                "filament_mm": 8732.467600000291,
+                "PLA_g": 26.045017096840798,
+                "time_s": 4481.032638534129,
+                "volume_cm3": 30.47239098022869
+              },
+              "G6_thigh": {
+                "filament_mm": 7022.254000000087,
+                "PLA_g": 20.944220335653448,
+                "time_s": 3758.7596158347014,
+                "volume_cm3": 27.60284068583542
+              },
+              "G6_shin": {
+                "filament_mm": 8428.318100000331,
+                "PLA_g": 25.137876149934304,
+                "time_s": 4518.252947596061,
+                "volume_cm3": 25.81319844736001
+              }
+            },
+            "four_legs_PLA_saving_g": 9.750207319066192
+          }
+        }
+      ],
+      "note": "Protected-region identity is checked in the separate CAD design reports, not inferred from STL similarity."
+    }
+  },
+  "failures": [],
+  "limitations": [
+    "Source and STL mesh validity plus sampled CAD clearances only.",
+    "Sampled poses do not prove clearance between every sample or with flexing/cables.",
+    "Servo cases are approximate catalogue envelopes; physical fit still governs.",
+    "No structural, fatigue, power, thermal or dynamically balanced gait validation.",
+    "Fixed reference-point crouch IK does not model sole rolling or sliding.",
+    "Geometric pose angles are not calibrated servo commands."
+  ],
+  "passed": true
+}

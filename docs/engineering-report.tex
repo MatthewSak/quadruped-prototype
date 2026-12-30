@@ -1,0 +1,99 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[margin=21mm]{geometry}
+\usepackage{XCharter}
+\usepackage{xcolor,graphicx,tabularx,booktabs,tikz}
+\usepackage{titlesec,enumitem,fancyhdr,hyperref}
+\usetikzlibrary{positioning,arrows.meta}
+\definecolor{ink}{HTML}{1B2837}
+\definecolor{accent}{HTML}{106067}
+\definecolor{muted}{HTML}{506170}
+\definecolor{rulegray}{HTML}{C5D1D6}
+\definecolor{panel}{HTML}{F0F6F6}
+\hypersetup{colorlinks=true,linkcolor=accent,urlcolor=accent,pdfauthor={Matthew Sakhno},pdftitle={12-joint quadruped prototype engineering report}}
+\color{ink}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\setlist{topsep=2pt,itemsep=2pt,leftmargin=1.6em}
+\titleformat{\section}{\normalfont\sffamily\bfseries\large\color{accent}}{}{0pt}{}
+\titlespacing*{\section}{0pt}{10pt}{2pt}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot[L]{\footnotesize\sffamily\textcolor{muted}{Matthew Sakhno \enspace / \enspace Engineering report}}
+\fancyfoot[R]{\footnotesize\sffamily\textcolor{muted}{\thepage}}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0.3pt}
+\begin{document}
+{\small\sffamily\bfseries\color{accent} ENGINEERING REPORT}\par\vspace{4pt}
+{\raggedright\fontsize{23}{27}\selectfont\bfseries 12-joint quadruped prototype\par}\vspace{4pt}
+{\small\sffamily\href{https://matthewsakhno.com/}{Matthew Sakhno} \enspace / \enspace Independent project \enspace / \enspace 2026}\par\vspace{4pt}
+{\color{rulegray}\hrule height 0.6pt}
+
+\section*{Design objective}
+I designed an original printed quadruped around twelve DM996 servos with a three-joint leg layout. Revision G focuses on printing one leg and checking the real actuator interface before committing to the full assembly. The open service frame provides access to the controller, power stages and harness.
+
+\vspace{2pt}
+\begin{minipage}[t]{0.49\textwidth}\centering
+\includegraphics[width=\linewidth,height=49mm,keepaspectratio]{quadruped-cad.jpg}\par
+{\small\itshape Revision G generated geometry.}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.49\textwidth}\centering
+\includegraphics[width=\linewidth,height=49mm,keepaspectratio]{first-leg-print.jpg}\par
+{\small\itshape First leg parts on the printer bed, November 23, 2026.}
+\end{minipage}
+
+\section*{Mechanical design}
+The 360 $\times$ 128 $\times$ 74 mm body is split for printing. Longitudinal channels, diagonal webs and local gussets preserve mounting interfaces. The 108 mm upper and 116 mm lower links retain full ends around the horn seats. Rounded openings save material along the midspans. The open frame is the default configuration, with optional top guards as separate parts.
+
+\section*{Evidence}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabularx}{\textwidth}{@{}p{0.25\textwidth}Y@{}}
+\toprule
+\textbf{Check} & \textbf{Evidence and scope}\\
+\midrule
+Physical print & The first leg parts were printed. The photo does not establish fit, assembly or motion.\\
+Horn interface & A printed coupon matched the stock horn hole spacing. The full assembly still needs fastener, clearance and load checks.\\
+Geometry & The release has 37 default print files. The portable source check compared each regenerated part volume against the release.\\
+Mass & The same PLA slicer profile estimated 663 g for covered Rev F and 523 g for open Rev G. Estimated assembled mass is 2.08 kg. No scale measurement has been recorded.\\
+\bottomrule
+\end{tabularx}
+
+\section*{Next hardware test}
+Remove supports and verify the full leg against the actual servo case, horn, fasteners, idler and cable exits. Move the supported leg through the intended joint range before applying load. Measure actual printed mass and leave walking, runtime and full-robot electrical loads for subsequent tests.
+
+\newpage
+\section*{Planned control architecture}
+The architecture separates high-level control, PWM generation, and servo power. The planned controller chain connects a Raspberry Pi 4B to an ESP32 and a PCA9685. The PWM board supplies commands to three joints on each of four legs. Two planned power branches each feed six servos. The complete system has yet to be commissioned.
+
+\begin{center}
+\begin{tikzpicture}[
+ component/.style={draw=accent,fill=panel,rounded corners=3pt,minimum height=12mm,text width=27mm,align=center,inner sep=2mm,font=\small\sffamily},
+ route/.style={draw=accent,thick,-{Stealth}},
+ edgecaption/.style={font=\footnotesize\sffamily,text=muted,align=center,fill=white,inner sep=1pt}]
+ \node[component] (pi) {Raspberry Pi 4B};
+ \node[component,right=8mm of pi] (esp) {ESP32};
+ \node[component,right=8mm of esp] (pwm) {PCA9685};
+ \node[component,right=8mm of pwm] (joints) {Four legs\\Three joints each};
+ \node[component,below=12mm of esp] (supply) {Planned 3S supply};
+ \node[component,below=12mm of pwm] (branches) {Two servo banks};
+ \draw[route] (pi) -- (esp);
+ \draw[route] (esp) -- (pwm);
+ \draw[route] (pwm) -- (joints);
+ \draw[route] (supply) -- (branches);
+ \draw[route] (branches.east) -| (joints.south);
+\end{tikzpicture}
+
+{\small\itshape Command and power branches of the planned robot.}
+\end{center}
+
+\section*{Design checks and limitations}
+The CAD envelopes and sampled checks support packaging review. The drivetrain still needs unloaded motion, current and temperature measurements, followed by controlled load tests. Slicer masses compare configurations under a consistent profile and are not material or deflection tests. The released assembly geometry is a reference for viewing, with simplified component envelopes. Print files describe the custom parts separately.
+
+\section*{Repository contents}
+\begin{itemize}
+ \item \href{https://github.com/MatthewSak/quadruped-prototype/tree/main/cad/source}{Geometry and export scripts} generate the Rev G parts.
+ \item \href{https://github.com/MatthewSak/quadruped-prototype/tree/main/cad/print-parts}{Individual print parts} include chassis sections, the four legs, and the electronics supports.
+ \item \href{https://github.com/MatthewSak/quadruped-prototype/tree/main/cad/reference}{Reference assemblies} show the robot and one leg for inspection.
+ \item \href{https://github.com/MatthewSak/quadruped-prototype/tree/main/results}{Design checks and assumptions} document geometric and load screening, estimated masses and slicer comparisons.
+\end{itemize}
+\end{document}

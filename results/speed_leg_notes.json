@@ -1,0 +1,71 @@
+{
+  "module": "work/original_dog/speed_legs.py",
+  "revision": "Rev G6 open-rib midspans",
+  "link_lengths_mm": [
+    108,
+    116
+  ],
+  "baseline_pivots_changed": false,
+  "stock_horn_pair_mm": [
+    -7.5,
+    7.5
+  ],
+  "parts": {
+    "thigh": {
+      "old_volume_cm3": 35.104348838826574,
+      "new_volume_cm3": 27.60284068583542,
+      "components": 1,
+      "status": "Error.NoError",
+      "new_outside_old_mm3": -2.1316282072803006e-14
+    },
+    "shin": {
+      "old_volume_cm3": 30.47239098022869,
+      "new_volume_cm3": 25.81319844736001,
+      "components": 1,
+      "status": "Error.NoError",
+      "new_outside_old_mm3": 3.301525719479059e-14
+    }
+  },
+  "removed_volume_inside_protected_interface_masks_mm3": {
+    "hip_horn_seat_and_access": 0.0,
+    "knee_horn_seat": 0.0,
+    "knee_ear_pad_and_fastener_zones": 0.0,
+    "knee_case_cradle_and_cable_end": 2.6645352591003757e-15,
+    "ankle_socket_zone": 0.0
+  },
+  "foot_unchanged_volume_difference_mm3": 0.0,
+  "selected_profile": "0.20mm / four walls /15% infill / supports off / same orientation as RevF control",
+  "limitations": [
+    "Prototype geometry; no material-strength, fatigue or physical gait validation.",
+    "Six-millimetre open rib sections need the one-leg load/endurance test before a full print.",
+    "Four-wall slicing adds opening perimeters; do not infer printed mass saving from CAD volume.",
+    "Four-millimetre and blind C-channel/hip-cup variants were rejected; they are not in the released module."
+  ],
+  "slice_comparison": {
+    "F_thigh": {
+      "filament_mm": 7535.375700000214,
+      "PLA_g": 22.474631218513508,
+      "time_s": 3788.288769700165,
+      "volume_cm3": 35.104348838826574
+    },
+    "F_shin": {
+      "filament_mm": 8732.467600000291,
+      "PLA_g": 26.045017096840798,
+      "time_s": 4481.032638534129,
+      "volume_cm3": 30.47239098022869
+    },
+    "G6_thigh": {
+      "filament_mm": 7022.254000000087,
+      "PLA_g": 20.944220335653448,
+      "time_s": 3758.7596158347014,
+      "volume_cm3": 27.60284068583542
+    },
+    "G6_shin": {
+      "filament_mm": 8428.318100000331,
+      "PLA_g": 25.137876149934304,
+      "time_s": 4518.252947596061,
+      "volume_cm3": 25.81319844736001
+    }
+  },
+  "four_legs_PLA_saving_g": 9.750207319066192
+}

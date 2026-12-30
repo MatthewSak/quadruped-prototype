@@ -1,0 +1,362 @@
+{
+  "groups": {
+    "chassis": {
+      "old_cm3": 197.06245428937257,
+      "new_cm3": 160.670132532886,
+      "removed_percent": 18.46740511160333
+    },
+    "hood": {
+      "old_cm3": 64.96870433059549,
+      "new_cm3": 40.45664952277915,
+      "removed_percent": 37.729019010577616
+    },
+    "side_panels": {
+      "old_cm3": 30.895531077989855,
+      "new_cm3": 25.453007344408498,
+      "removed_percent": 17.615893120085058
+    },
+    "electronics_trays": {
+      "old_cm3": 53.62992754937421,
+      "new_cm3": 46.82048916767116,
+      "removed_percent": 12.697086669442093
+    }
+  },
+  "parts": [
+    {
+      "name": "Chassis_rear",
+      "status": "Error.NoError",
+      "components": 1,
+      "cm3": 60.40238324100257,
+      "dimensions_mm": [
+        179.36034230720813,
+        128.0,
+        47.0
+      ]
+    },
+    {
+      "name": "Chassis_front",
+      "status": "Error.NoError",
+      "components": 1,
+      "cm3": 87.18893156876253,
+      "dimensions_mm": [
+        179.99999999947548,
+        128.0,
+        46.166666666666664
+      ]
+    },
+    {
+      "name": "Chassis_splice_left",
+      "status": "Error.NoError",
+      "components": 1,
+      "cm3": 6.53940886156045,
+      "dimensions_mm": [
+        52.0,
+        21.80000000447035,
+        6.2
+      ]
+    },
+    {
+      "name": "Chassis_splice_right",
+      "status": "Error.NoError",
+      "components": 1,
+      "cm3": 6.53940886156045,
+      "dimensions_mm": [
+        52.0,
+        21.80000000447035,
+        6.2
+      ]
+    },
+    {
+      "name": "Vented_hood_rear",
+      "status": "Error.NoError",
+      "components": 1,
+      "cm3": 21.78024933085242,
+      "dimensions_mm": [
+        177.10714285714286,
+        115.0,
+        31.0
+      ]
+    },
+    {
+      "name": "Vented_hood_front",
+      "status": "Error.NoError",
+      "components": 1,
+      "cm3": 18.67640019192673,
+      "dimensions_mm": [
+        166.67142857142858,
+        115.0,
+        31.0
+      ]
+    },
+    {
+      "name": "Right front side cover",
+      "status": "Error.NoError",
+      "components": 1,
+      "cm3": 6.363251836102124,
+      "dimensions_mm": [
+        59.0,
+        34.5,
+        70.63263157894737
+      ]
+    },
+    {
+      "name": "Left front side cover",
+      "status": "Error.NoError",
+      "components": 1,
+      "cm3": 6.3632518361021235,
+      "dimensions_mm": [
+        59.0,
+        34.5,
+        70.63263157894737
+      ]
+    },
+    {
+      "name": "Right rear side cover",
+      "status": "Error.NoError",
+      "components": 1,
+      "cm3": 6.363251836102125,
+      "dimensions_mm": [
+        59.0,
+        34.5,
+        70.63263157894737
+      ]
+    },
+    {
+      "name": "Left rear side cover",
+      "status": "Error.NoError",
+      "components": 1,
+      "cm3": 6.3632518361021235,
+      "dimensions_mm": [
+        59.0,
+        34.5,
+        70.63263157894737
+      ]
+    },
+    {
+      "name": "Battery_sled",
+      "status": "Error.NoError",
+      "components": 1,
+      "cm3": 10.766792098844949,
+      "dimensions_mm": [
+        138.7,
+        67.0,
+        7.5
+      ]
+    },
+    {
+      "name": "Pi_case_sled",
+      "status": "Error.NoError",
+      "components": 1,
+      "cm3": 13.22525101091395,
+      "dimensions_mm": [
+        130.0,
+        88.0,
+        6.799999999999997
+      ]
+    },
+    {
+      "name": "Rear_power_shelf_lower",
+      "status": "Error.NoError",
+      "components": 1,
+      "cm3": 3.0806686599155437,
+      "dimensions_mm": [
+        38.0,
+        68.0,
+        2.5999999999999996
+      ]
+    },
+    {
+      "name": "Rear_power_shelf_upper",
+      "status": "Error.NoError",
+      "components": 1,
+      "cm3": 3.0806686599155477,
+      "dimensions_mm": [
+        38.0,
+        68.0,
+        2.6000000000000014
+      ]
+    },
+    {
+      "name": "Rear_logic_supply_shelf",
+      "status": "Error.NoError",
+      "components": 1,
+      "cm3": 3.0806686599155477,
+      "dimensions_mm": [
+        38.0,
+        68.0,
+        2.6000000000000014
+      ]
+    },
+    {
+      "name": "WAGO_5V_shelf",
+      "status": "Error.NoError",
+      "components": 1,
+      "cm3": 6.300209983752763,
+      "dimensions_mm": [
+        38.0,
+        68.0,
+        12.200000000000003
+      ]
+    },
+    {
+      "name": "Front_control_shelf_lower",
+      "status": "Error.NoError",
+      "components": 1,
+      "cm3": 3.6431150472064324,
+      "dimensions_mm": [
+        42.0,
+        72.0,
+        2.8000000000000007
+      ]
+    },
+    {
+      "name": "Front_control_shelf_upper",
+      "status": "Error.NoError",
+      "components": 1,
+      "cm3": 3.6431150472064258,
+      "dimensions_mm": [
+        42.0,
+        72.0,
+        2.799999999999997
+      ]
+    }
+  ],
+  "interface_checks": [
+    {
+      "part": "Chassis_rear",
+      "removed_from_protected_regions_mm3": 0.0
+    },
+    {
+      "part": "Chassis_front",
+      "removed_from_protected_regions_mm3": -8.970602038971265e-14
+    },
+    {
+      "part": "Chassis_splice_left",
+      "removed_from_protected_regions_mm3": 0.0
+    },
+    {
+      "part": "Chassis_splice_right",
+      "removed_from_protected_regions_mm3": 0.0
+    },
+    {
+      "part": "Vented_hood_rear",
+      "removed_from_protected_regions_mm3": 1.3322676295501878e-15
+    },
+    {
+      "part": "Vented_hood_front",
+      "removed_from_protected_regions_mm3": 3.552713678800501e-15
+    },
+    {
+      "part": "Right front side cover",
+      "removed_from_protected_regions_mm3": 0.0
+    },
+    {
+      "part": "Left front side cover",
+      "removed_from_protected_regions_mm3": 0.0
+    },
+    {
+      "part": "Right rear side cover",
+      "removed_from_protected_regions_mm3": 0.0
+    },
+    {
+      "part": "Left rear side cover",
+      "removed_from_protected_regions_mm3": 0.0
+    },
+    {
+      "part": "Battery_sled",
+      "removed_from_protected_regions_mm3": 0.0
+    },
+    {
+      "part": "Pi_case_sled",
+      "removed_from_protected_regions_mm3": 0.0
+    },
+    {
+      "part": "Rear_power_shelf_lower",
+      "removed_from_protected_regions_mm3": 0.0
+    },
+    {
+      "part": "Rear_power_shelf_upper",
+      "removed_from_protected_regions_mm3": 0.0
+    },
+    {
+      "part": "Rear_logic_supply_shelf",
+      "removed_from_protected_regions_mm3": 0.0
+    },
+    {
+      "part": "WAGO_5V_shelf",
+      "removed_from_protected_regions_mm3": 0.0
+    },
+    {
+      "part": "Front_control_shelf_lower",
+      "removed_from_protected_regions_mm3": 0.0
+    },
+    {
+      "part": "Front_control_shelf_upper",
+      "removed_from_protected_regions_mm3": 0.0
+    }
+  ],
+  "shoulder_bore_checks": [
+    {
+      "x_mm": -119.93445,
+      "side": "left",
+      "nominal_bore_diameter_mm": 3.4,
+      "test_diameter_mm": 3.3,
+      "occupied_bore_mm3": 0
+    },
+    {
+      "x_mm": -119.93445,
+      "side": "right",
+      "nominal_bore_diameter_mm": 3.4,
+      "test_diameter_mm": 3.3,
+      "occupied_bore_mm3": 0
+    },
+    {
+      "x_mm": -101.93445,
+      "side": "left",
+      "nominal_bore_diameter_mm": 3.4,
+      "test_diameter_mm": 3.3,
+      "occupied_bore_mm3": 0
+    },
+    {
+      "x_mm": -101.93445,
+      "side": "right",
+      "nominal_bore_diameter_mm": 3.4,
+      "test_diameter_mm": 3.3,
+      "occupied_bore_mm3": 0
+    },
+    {
+      "x_mm": 101.93445,
+      "side": "left",
+      "nominal_bore_diameter_mm": 3.4,
+      "test_diameter_mm": 3.3,
+      "occupied_bore_mm3": 0
+    },
+    {
+      "x_mm": 101.93445,
+      "side": "right",
+      "nominal_bore_diameter_mm": 3.4,
+      "test_diameter_mm": 3.3,
+      "occupied_bore_mm3": 0
+    },
+    {
+      "x_mm": 119.93445,
+      "side": "left",
+      "nominal_bore_diameter_mm": 3.4,
+      "test_diameter_mm": 3.3,
+      "occupied_bore_mm3": 0
+    },
+    {
+      "x_mm": 119.93445,
+      "side": "right",
+      "nominal_bore_diameter_mm": 3.4,
+      "test_diameter_mm": 3.3,
+      "occupied_bore_mm3": 0
+    }
+  ],
+  "interface_policy": "All existing mounting coordinates retained; no new actuator, battery or electronics required.",
+  "limitations": [
+    "CAD connectivity checks only, not a strength proof.",
+    "Open hood is a service guard rather than a weather seal.",
+    "Actual mass requires slicing; model volume is not filament mass."
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "passed": true,
+  "parts_compared": 37,
+  "volume_tolerance_cm3": 1e-05,
+  "portable_source": "CAD_source"
+}

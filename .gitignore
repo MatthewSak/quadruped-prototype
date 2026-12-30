@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+cad/Regenerated/
+*.aux
+*.log
+*.out

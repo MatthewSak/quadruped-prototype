@@ -37,16 +37,9 @@ The exporter writes to `cad/Regenerated/`. The [verification script](cad/verify_
 - **Service.** The open frame leaves electronics and routing accessible. The top guards are optional.
 - **Control plan.** A Raspberry Pi, ESP32, and PCA9685 separate high-level control from PWM distribution. The design has two six-servo power banks. Combined load has yet to be verified.
 
-```mermaid
-flowchart LR
-    Pi["Raspberry Pi 4B"] -->|"Planned USB link"| MCU["ESP32"]
-    MCU -->|"I²C"| PWM["PCA9685"]
-    PWM -->|"12 PWM commands"| Servos["Four legs with three joints each"]
-    Power["Planned 3S supply"] --> BankA["Servo bank A"]
-    Power --> BankB["Servo bank B"]
-    BankA -->|"Six servo feeds"| Servos
-    BankB -->|"Six servo feeds"| Servos
-```
+<img src="docs/diagrams/quadruped-control-and-power.png" width="620" alt="The planned Raspberry Pi and ESP32 link leads to PCA9685 commands for twelve joints. A planned 3S supply feeds the servos through two banks.">
+
+[Editable diagram source](docs/diagrams/quadruped-control-and-power.mmd)
 
 The diagram is a planned architecture. It omits wire sizing, fusing, connector selection and commissioning checks.
 
